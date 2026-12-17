@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI를 위한 대림대학교 자원</title>
+<style>
+:root{--blue:#0095C8;--deep:#00668A;--gray:#666}
+body{margin:0;font-family:system-ui,sans-serif;background:#f2f8fb;color:#272425;line-height:1.7;word-break:keep-all}
+header{background:#fff;border-bottom:4px solid var(--blue)}
+header div,main{max-width:960px;margin:0 auto;padding:12px 20px}
+header div{display:flex;align-items:center;gap:12px}
+header img{width:52px;height:52px}
+h1{font-size:28px;margin:24px 0 8px;color:var(--deep)}
+h2{font-size:20px;margin:32px 0 8px;color:var(--deep)}
+header h2{font-size:20px;margin:0}
+.lead{font-size:16px;color:#444;margin:0 0 20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{display:block;background:#fff;border:1px solid #d5e6ee;border-radius:20px;padding:24px;text-decoration:none;color:inherit}
+.card:hover,.card:focus-visible{background:#e3f4fb}
+.card .ico{font-size:30px}
+.card h3{font-size:20px;margin:12px 0 4px;color:#272425}
+.card p{margin:0;color:#555}
+pre,code{font-family:ui-monospace,Menlo,monospace;font-size:14px}
+pre{background:#fff;border:1px solid #d5e6ee;border-radius:12px;padding:14px;overflow:auto;white-space:pre-wrap;word-break:break-all}
+button{border:1px solid var(--blue);background:#fff;color:var(--deep);border-radius:18px;padding:6px 14px;cursor:pointer;font:inherit}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.note{font-size:13px;color:var(--gray)}
+:focus-visible{outline:3px solid #F1A000}
+</style></head><body>
+<header><div><img src="symbol.png" alt="대림대학교 심볼">
+<span><h2>대림대학교 학생서비스</h2><span class="note">학생 프로젝트 · 학교 공식 서비스가 아닙니다</span></span></div></header>
+<main>
+<h1>AI를 위한 대림대학교 자원</h1>
+<p class="lead">AI 도구가 대림대학교 학생서비스 안내를 더 잘 이해하도록 3가지를 제공해요.</p>
+<div class="cards">
+<a class="card" href="/llms/quick-reference.md"><div class="ico" aria-hidden="true">⭐</div><h3>LLM Quick Reference</h3><p>AI에게 답하는 규칙과 자주 하는 실수를 한 번에 전달하는 페이지예요.</p></a>
+<a class="card" href="#mcp"><div class="ico" aria-hidden="true">🖥️</div><h3>MCP 서버</h3><p>AI가 대림대 자료를 직접 검색하게 해주는 서버예요.</p></a>
+<a class="card" href="/llms.txt"><div class="ico" aria-hidden="true">🔗</div><h3>llms.txt</h3><p>AI에게 안내 카드와 문서의 전체 목차를 알려주는 표준 인덱스예요.</p></a>
+</div>
+
+<h2>주소만 붙여 넣어서 쓰기</h2>
+<p>설치 없이 AI 채팅에 아래 주소를 알려 주세요. “이 안내를 참고해 답해 줘”라고 요청하면 됩니다.</p>
+<div class="row"><pre id="u1"></pre><button data-copy="u1">복사</button></div>
+<div class="row"><pre id="u2"></pre><button data-copy="u2">복사</button></div>
+<p class="note">모든 문서 주소 끝에 <code>.md</code>가 붙어 있어 마크다운 원문을 바로 받을 수 있어요. 예: <code>/llms/card-minor.md</code></p>
+
+<h2 id="mcp">MCP 서버 연결</h2>
+<p>이 저장소를 받은 위치의 <strong>절대 경로</strong>를 <code>&lt;경로&gt;</code>에 넣으세요. 서버 이름은 <code>daelim-kiosk</code>, 도구 이름은 <code>mcp_daelim_*</code>입니다.</p>
+<pre>claude mcp add daelim -- uv run --directory &lt;경로&gt; python -m app.server
+codex mcp add daelim -- uv run --directory &lt;경로&gt; python -m app.server
+gemini mcp add daelim uv run --directory &lt;경로&gt; python -m app.server</pre>
+<p class="note">자세한 설정 파일 형식(Claude Desktop, Cursor, VS Code, Codex)은 저장소 README를 보세요. 처음에는 <code>uv run python -m app.crawl</code>로 자료를 수집해야 해요.</p>
+<p class="note">이 자료는 수집한 시점의 안내예요. 신청 전에는 각 문서의 출처 링크나 담당 부서로 확인하세요.</p>
+</main>
+<script>
+u1.textContent=location.origin+'/llms.txt';u2.textContent=location.origin+'/llms/quick-reference.md';
+document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='복사됨'}catch{b.textContent='직접 선택해 복사해 주세요'}});
+</script></body></html>

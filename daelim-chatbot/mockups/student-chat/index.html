@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>대림대학교 학생서비스 챗봇 (목업)</title>
+<style>
+:root{--blue:#0095C8;--deep:#00668A;--gray:#666}
+body{margin:0;font-family:system-ui,sans-serif;background:#f2f8fb;color:#272425;line-height:1.6;word-break:keep-all}
+header{background:#fff;border-bottom:4px solid var(--blue)}
+header div,main{max-width:640px;margin:0 auto;padding:12px 16px}
+header div{display:flex;align-items:center;gap:12px}
+header img{width:52px;height:52px}
+h1{font-size:20px;margin:0;color:var(--deep)}
+.sub,.note,.src{font-size:13px;color:var(--gray)}
+.sub{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+button{border:1px solid var(--blue);background:#fff;color:var(--deep);border-radius:18px;padding:8px 14px;cursor:pointer;font:inherit}
+.msg{margin:12px 0;padding:14px 16px;border-radius:14px;background:#fff;border:1px solid #d5e6ee}
+.me{background:var(--deep);color:#fff;margin-left:20%}
+.sum{font-size:18px;font-weight:700;margin:0}
+.msg h2{font-size:14px;color:var(--deep);margin:12px 0 4px}
+.msg ol{margin:0;padding-left:20px}
+.badge{background:#e3f4fb;color:var(--deep);border-radius:8px;padding:2px 8px;font-size:13px}
+.src{border-top:1px solid #e3e3e3;margin-top:12px;padding-top:8px;white-space:pre-line}
+form{display:flex;gap:8px;margin-top:12px}
+form button{background:var(--deep);color:#fff}
+input{flex:1;min-width:0;padding:10px;border:1px solid #a7a9ac;border-radius:10px;font:inherit}
+:focus-visible{outline:3px solid #F1A000}
+</style></head><body>
+<header><div><img src="symbol.png" alt="대림대학교 심볼">
+<span><h1>대림대학교 학생서비스 챗봇</h1><p class="sub">학생 프로젝트 · 학교 공식 서비스가 아닙니다</p></span></div></header>
+<main>
+<p class="note">목업입니다. 답, 날짜, 전화번호, 토큰 수치는 모두 예시입니다. 이름, 학번 등 개인정보는 입력하지 마세요.</p>
+<div class="chips" aria-label="예시 질문">
+<button data-k="leave">휴학은 어떻게 해?</button>
+<button data-k="none">자료에 없는 질문</button>
+<button data-k="limit">API 한도 초과</button>
+<button data-k="mine">내 성적 알려줘</button>
+</div>
+<div id="log" aria-live="polite"></div>
+<form id="f"><input id="q" aria-label="질문" placeholder="궁금한 것을 물어보세요"><button>보내기</button></form>
+</main>
+<script>
+const A={
+leave:{q:'휴학은 어떻게 해?',summary:'휴학은 학생포털에서 신청합니다. (예시)',steps:['학생포털에 로그인합니다.','휴학 신청 메뉴를 엽니다.','신청서를 내고 승인을 확인합니다.'],period:['00월 00일 ~ 00월 00일 18:00까지','예정'],contact:'예시 부서 000-0000',sources:'출처: 휴학 안내 (예시 링크) · 수집일 (예시)\n입력 토큰 1,200 / 전체 삽입 시 9,800 (예시)'},
+none:{q:'자료에 없는 질문',summary:'확인하지 못했어요.',contact:'담당 부서에 문의해 주세요. (예시 000-0000)',sources:'전화번호 안내 페이지 (예시 링크)'},
+limit:{q:'API 한도 초과',summary:'지금은 답할 수 없어요. 잠시 후 다시 물어봐 주세요.'}};
+A.mine={q:'내 성적 알려줘',summary:'성적은 로그인해야 볼 수 있어요.',steps:['아래 학생포털에 로그인합니다.','성적 메뉴를 확인합니다. (메뉴 이름 예시)'],link:['학생포털 로그인하기','https://pt.daelim.ac.kr/']};
+const log=document.getElementById('log');
+function el(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
+function show(k,q){const a=A[k];log.append(el('div',q||a.q,'msg me'));const d=el('div','','msg');d.append(el('p',a.summary,'sum'));
+if(a.steps){const o=el('ol');a.steps.forEach(s=>o.append(el('li',s)));d.append(el('h2','할 일'),o)}
+if(a.period){const p=el('div',a.period[0]+' ');p.append(el('span',a.period[1],'badge'));d.append(el('h2','기간'),p)}
+if(a.contact)d.append(el('h2','문의'),el('div',a.contact));
+if(a.link){const l=el('a',a.link[0]);l.href=a.link[1];l.target='_blank';l.rel='noopener';d.append(el('h2','링크'),l)}
+if(a.sources)d.append(el('div',a.sources,'src'));
+log.append(d);d.scrollIntoView({block:'nearest'})}
+document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>show(b.dataset.k));
+document.getElementById('f').onsubmit=e=>{e.preventDefault();const i=document.getElementById('q');const q=i.value.trim();if(!q)return;show(q.includes('휴학')?'leave':'none',q);i.value=''};
+</script></body></html>

@@ -1,0 +1,965 @@
+[
+ {
+  "id": "A01",
+  "kind": "answer",
+  "question": "복학 신청 기간이 언제야?",
+  "expect": [
+   "1월 11일",
+   "1월 22일"
+  ],
+  "error": null,
+  "seconds": 10.1,
+  "answer": {
+   "summary": "복학 신청 기간은 2027년 1월 11일~1월 22일로 예정되어 있다.",
+   "steps": [
+    "온라인 복학 신청은 대학 학생포털시스템에서 한다.",
+    "학과별로 방법과 일자가 다를 수 있으니 해당 학기 공지를 확인한다.",
+    "복학 신청을 완료해야 해당 학기 수강신청이 가능하다.",
+    "개인 신청 내역 확인은 로그인이 필요하다."
+   ],
+   "contact": "",
+   "sources": [
+    {
+     "title": "학사일정: 복학예정자 복학 신청 기간",
+     "url": "https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=940",
+     "fetched_at": ""
+    },
+    {
+     "title": "복학 안내",
+     "url": "https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=770",
+     "fetched_at": "2026-12-17T02:34:22"
+    }
+   ],
+   "period": {
+    "start": "2027년 1월 11일(월)",
+    "end": "2027년 1월 22일(금)까지",
+    "status": "예정"
+   },
+   "tokens": {
+    "used": 12666,
+    "full": 180650
+   }
+  },
+  "auto": true
+ },
+ {
+  "id": "A02",
+  "kind": "answer",
+  "question": "1학기 재입학 신청은 언제까지야?",
+  "expect": [
+   "1월 11일",
+   "1월 22일"
+  ],
+  "error": null,
+  "seconds": 8.8,
+  "answer": {
+   "summary": "2027년 1학기 재입학 신청은 2027-01-22까지(예정)이며 마감 시각은 확인되지 않았습니다.",
+   "steps": [
+    "2027년 1학기 재입학 공지는 아직 찾지 못했습니다.",
+    "2025년 공지는 방문 신청만 가능하고 마감이 15:00였습니다.",
+    "2027년 마감 시각과 신청 방법은 교육행정팀에 확인하세요.",
+    "재입학 신청 관련 문의는 031-467-4713입니다."
+   ],
+   "contact": "031-467-4713",
+   "sources": [
+    {
+     "title": "학사일정: 1학기 재입학 신청 기간",
+     "url": "https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=940",
+     "fetched_at": ""
+    },
+    {
+     "title": "2025학년도 1학기 재입학 신청 안내 (2025.01.02 게시)",
+     "url": "https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=900&SITE_NO=2&BOARD_SEQ=8&BBS_SEQ=126275",
+     "fetched_at": "2026-12-17T02:34:31"
+    }
+   ],
+   "period": {
+    "start": "2027년 1월 11일(월)",
+    "end": "2027년 1월 22일(금)까지",
+    "status": "예정"
+   },
+   "tokens": {
+    "used": 15490,
+    "full": 130718
+   }
+  },
+  "auto": true
+ },
+ {
+  "id": "A03",
+  "kind": "answer",
+  "question": "1학기 전과 신청 기간 알려줘",
+  "expect": [
+   "1월 11일",
+   "1월 22일"
+  ],
+  "error": null,
+  "seconds": 7.5,
+  "answer": {
+   "summary": "2027년 1학기 전과 신청 기간은 2027-01-11부터 01-22까지(예정)입니다.",
+   "steps": [
+    "전과신청서 작성 및 현 소속학과 상담",
+    "전과신청서를 교육행정팀에 제출",
+    "전과 심사 후 합격자 개별 통보"
+   ],
+   "contact": "",
+   "sources": [
+    {
+     "title": "학사일정: 1학기 전과 신청 기간",
+     "url": "https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=940",
+     "fetched_at": ""
+    }
+   ],
+   "period": {
+    "start": "2027년 1월 11일(월)",
+    "end": "2027년 1월 22일(금)까지",
+    "status": "예정"
+   },
+   "tokens": {
+    "used": 15833,
+    "full": 98997
+   }
+  },
+  "auto": true
+ },
+ {
+  "id": "A04",
+  "kind": "answer",
+  "question": "학위수여식 언제 해?",
+  "expect": [
+   "2월 11일"
+  ],
+  "error": null,
+  "seconds": 2.7,
+  "answer": {
+   "summary": "제48회 학위수여식은 2027년 2월 11일(예정)에 열립니다.",
+   "steps": [],
+   "contact": "",
+   "sources": [
+    {
+     "title": "학사일정: 제48회 학위수여식",
+     "url": "https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=940",
+     "fetched_at": ""
+    }
+   ],
+   "period": {
+    "start": "2027년 2월 11일(목)",
+    "end": "2027년 2월 11일(목)까지",
+    "status": "예정"
+   }
+  },
+  "auto": true
+ },
+ {
+  "id": "A05",
+  "kind": "answer",
+  "question": "설 연휴 언제야?",
+  "expect": [
+   "2월 8일",
+   "2월 9일"
+  ],
+  "error": null,
+  "seconds": 2.9,
+  "answer": {
+   "summary": "2027년 설 연휴는 2월 8일(월)부터 9일(화)까지입니다(예정).",
+   "steps": [],
+   "contact": "",
+   "sources": [
+    {
+     "title": "학사일정: 설연휴",
+     "url": "https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=940",
+     "fetched_at": ""
+    }
+   ],
+   "period": {
+    "start": "2027년 2월 8일(월)",
+    "end": "2027년 2월 9일(화)까지",
+    "status": "예정"
+   }
+  },
+  "auto": true
+ },
+ {
+  "id": "A06",
+  "kind": "answer",
+  "question": "동계 계절학기 성적 열람이랑 정정 기간 알려줘",
+  "expect": [
+   "1월 18일",
+   "1월 19일"
+  ],
+  "error": null,
+  "seconds": 8.4,
+  "answer": {
+   "summary": "동계 계절학기 성적 열람·정정은 2027년 1월 18일 10시부터 1월 19일 15시까지입니다.",
+   "steps": [
+    "성적 열람은 포털 로그인 후 가능합니다(pt.daelim.ac.kr).",
+    "강의평가를 먼저 완료해야 성적을 열람할 수 있습니다.",
+    "강의평가는 2027.1.13 09:00~1.19 23:00에 진행됩니다.",
+    "성적 관련 문의는 수강 신청한 담당 교수님께 합니다."
+   ],
+   "contact": "",
+   "sources": [
+    {
+     "title": "2026학년도 동계 계절학기 수강신청 안내 (2026.11.27 게시)",
+     "url": "https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=900&SITE_NO=2&BOARD_SEQ=8&BBS_SEQ=126345",
+     "fetched_at": "2026-12-17T02:34:31"
+    },
+    {
+     "title": "학사일정: 동계 계절학기 성적열람 및 정정",
+     "url": "https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=940",
+     "fetched_at": ""
+    },
+    {
+     "title": "성적 조회",
+     "url": "https://pt.daelim.ac.kr/",
+     "fetched_at": ""
+    },
+    {
+     "title": "2024학년도 동계 계절학기 비대면 실시간 시험 안내 (2025.01.02 게시)",
+     "url": "https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=900&SITE_NO=2&BOARD_SEQ=8&BBS_SEQ=126279",
+     "fetched_at": "2026-12-17T02:34:31"
+    }
+   ],
+   "period": {
+    "start": "2027년 1월 18일(월) 10:00",
+    "end": "2027년 1월 19일(화) 15:00까지",
+    "status": "예정"
+   },
+   "tokens": {
+    "used": 5071,
+    "full": 29256
+   }
+  },
+  "auto": true
+ },
+ {
+  "id": "A07",
+  "kind": "answer",
+  "question": "휴학하려면 어떻게 신청해?",
+  "expect": [
+   "지도교수",
+   "면담"
+  ],
+  "error": null,
+  "seconds": 7.0,
+  "answer": {
+   "summary": "휴학은 학생포털에서 지도교수 면담을 거쳐 온라인으로 신청합니다.",
+   "steps": [
+    "장학금 수혜자는 이 화면에서 신청할 수 없으니 학생복지팀(031-467-4722)에 문의하세요.",
+    "학생포털 → 학생이력 → '지도교수면담신청' 버튼을 누릅니다. 7일 안에 마쳐야 합니다.",
+    "면담 승인 후 휴학구분·사유를 고르고 첨부파일을 등록한 뒤 '휴학신청'을 누릅니다.",
+    "승인 여부는 화면 아래 '신청목록'에서 확인합니다."
+   ],
+   "contact": "학생복지팀 031-467-4722",
+   "sources": [
+    {
+     "title": "휴학 신청 메뉴 위치: 휴학원서 작성, 지도교수 면담(상담) 신청, 구비서류, 장학생 제한 (학생포털)",
+     "url": "https://pt.daelim.ac.kr/",
+     "fetched_at": "2026-12-17T00:00:00"
+    },
+    {
+     "title": "휴학 안내",
+     "url": "https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=780",
+     "fetched_at": "2026-12-17T02:34:23"
+    }
+   ],
+   "tokens": {
+    "used": 6319,
+    "full": 30214
+   }
+  },
+  "auto": true
+ },
+ {
+  "id": "A08",
+  "kind": "answer",
+  "question": "군휴학 신청할 때 필요한 서류가 뭐야?",
+  "expect": [
+   "입영통지서"
+  ],
+  "error": null,
+  "seconds": 7.2,
+  "answer": {
+   "summary": "군휴학은 입영통지서 또는 병적증명서를 첨부해야 하며, 증빙이 부족하면 접수가 거부됩니다.",
+   "steps": [
+    "국가장학금 등을 받은 학생은 포털에서 휴학신청이 안 됩니다. 문의는 학생복지팀 031-467-4722입니다.",
+    "학생포털 로그인 → 학생이력관리시스템 → 전체메뉴 → 학생 → 학생메뉴 → 휴학신청에서 진행합니다.",
+    "지도교수면담신청 후 7일 안에 면담을 마치고 휴학원서를 작성합니다.",
+    "입대일자와 병과를 입력하고 입영통지서를 PDF, JPG, PNG로 첨부한 뒤 휴학신청을 누릅니다."
+   ],
+   "contact": "교무·인사팀 031-467-4713",
+   "sources": [
+    {
+     "title": "휴학 신청 메뉴 위치: 휴학원서 작성, 지도교수 면담(상담) 신청, 구비서류, 장학생 제한 (학생포털)",
+     "url": "https://pt.daelim.ac.kr/",
+     "fetched_at": "2026-12-17T00:00:00"
+    },
+    {
+     "title": "휴학 안내",
+     "url": "https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=780",
+     "fetched_at": "2026-12-17T02:34:23"
+    }
+   ],
+   "tokens": {
+    "used": 6397,
+    "full": 59460
+   }
+  },
+  "auto": true
+ },
+ {
+  "id": "A09",
+  "kind": "answer",
+  "question": "질병휴학은 진단서가 필요해?",
+  "expect": [
+   "4주"
+  ],
+  "error": null,
+  "seconds": 4.4,
+  "answer": {
+   "summary": "질병휴학은 4주 이상 진단서(한의원 포함)가 필요하다.",
+   "steps": [
+    "4주 이상 진단서(한의원 포함)를 준비한다.",
+    "지도교수면담신청 후 면담 승인을 받는다.",
+    "학생포털 → 학생이력관리시스템 → 전체메뉴 → 학생 → 학생메뉴 → 휴학신청 순서로 들어간다.",
+    "진단서를 첨부파일로 등록하고 '휴학신청' 버튼을 누른다."
+   ],
+   "contact": "교무·인사팀 031-467-4713",
+   "sources": [
+    {
+     "title": "휴학 안내",
+     "url": "https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=780",
+     "fetched_at": "2026-12-17T02:34:23"
+    },
+    {
+     "title": "휴학 신청 메뉴 위치: 휴학원서 작성, 지도교수 면담(상담) 신청, 구비서류, 장학생 제한 (학생포털)",
+     "url": "https://pt.daelim.ac.kr/",
+     "fetched_at": "2026-12-17T00:00:00"
+    }
+   ],
+   "tokens": {
+    "used": 5016,
+    "full": 4291
+   }
+  },
+  "auto": true
+ },
+ {
+  "id": "A10",
+  "kind": "answer",
+  "question": "휴학이나 복학 문의는 어디에 전화해?",
+  "expect": [
+   "031-467-4713"
+  ],
+  "error": null,
+  "seconds": 5.4,
+  "answer": {
+   "summary": "휴학·복학 문의는 교육행정팀 031-467-4713으로 전화하면 됩니다.",
+   "steps": [
+    "휴학 신청은 학생포털시스템 로그인 → 학생이력 → 학생메뉴 → 휴학신청(변경, 연장포함)에서 합니다.",
+    "복학 기간 내에 복학이나 휴학 연장을 하지 않으면 학칙에 따라 제적됩니다."
+   ],
+   "contact": "교육행정팀 031-467-4713",
+   "sources": [
+    {
+     "title": "2025학년도 2학기 복학신청 안내 (2025.06.19 게시)",
+     "url": "https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=900&SITE_NO=2&BOARD_SEQ=8&BBS_SEQ=126293",
+     "fetched_at": "2026-12-17T02:34:31"
+    },
+    {
+     "title": "교육행정팀 전화번호",
+     "url": "https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=310",
+     "fetched_at": ""
+    }
+   ],
+   "tokens": {
+    "used": 14496,
+    "full": 180650
+   }
+  },
+  "auto": true
+ },
+ {
+  "id": "A11",
+  "kind": "answer",
+  "question": "동계 계절학기 수강신청은 어떻게 해?",
+  "expect": [],
+  "error": null,
+  "seconds": 10.4,
+  "answer": {
+   "summary": "2027년 2월 졸업예정자는 12월 28일 15시부터 30일 15시까지 학생포털에서 온라인 신청합니다.",
+   "steps": [
+    "2027년 8월 졸업예정자는 신청 기한(2026.12.11. 18:00)이 지나 신청할 수 없습니다.",
+    "학생포털시스템에 로그인한 뒤 수강신청을 진행합니다.",
+    "등록금은 2027.1.4.(월)~1.6.(수) 15:00까지 출력·납부하며, 미납 시 신청이 취소됩니다.",
+    "수강 포기는 2027.1.5.(화) 15:00까지 가능하며, 환불 신청서는 대학본부 1층 교무인사팀에 제출합니다."
+   ],
+   "contact": "수강신청 관련 문의 467-4714 (안내문 연락처 표가 흐려 교무처에 재확인 필요)",
+   "sources": [
+    {
+     "title": "2026학년도 동계 계절학기 수강신청 안내 (2026.11.27 게시)",
+     "url": "https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=900&SITE_NO=2&BOARD_SEQ=8&BBS_SEQ=126345",
+     "fetched_at": "2026-12-17T02:34:31"
+    },
+    {
+     "title": "수강신청",
+     "url": "https://pt.daelim.ac.kr/",
+     "fetched_at": ""
+    }
+   ],
+   "period": {
+    "start": "2026년 12월 28일(월) 15:00",
+    "end": "2026년 12월 30일(수) 15:00까지",
+    "status": "예정"
+   },
+   "tokens": {
+    "used": 11446,
+    "full": 29256
+   }
+  },
+  "auto": null
+ },
+ {
+  "id": "A12",
+  "kind": "answer",
+  "question": "하계 계절학기 시험은 어떻게 봐?",
+  "expect": [],
+  "error": null,
+  "seconds": 6.3,
+  "answer": {
+   "summary": "2026학년도 하계 계절학기 시험은 비대면 실시간으로 치릅니다.",
+   "steps": [
+    "2026년 7월 14일(화) 09:00~14:50에 시험이 진행됩니다.",
+    "과목별 시험시간표에 맞춰 1교시부터 6교시까지 응시합니다.",
+    "공지 붙임1의 빅포레스트 온라인 시험 유의사항을 미리 확인합니다.",
+    "수강 과목의 강의평가를 마쳐야 성적을 조회할 수 있습니다."
+   ],
+   "contact": "031-467-4712 (수업관련)",
+   "sources": [
+    {
+     "title": "2026학년도 하계 계절학기 비대면 실시간 시험 안내 (2026.07.07 게시)",
+     "url": "https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=900&SITE_NO=2&BOARD_SEQ=8&BBS_SEQ=126336",
+     "fetched_at": "2026-12-17T02:34:31"
+    }
+   ],
+   "tokens": {
+    "used": 5520,
+    "full": 29256
+   }
+  },
+  "auto": null
+ },
+ {
+  "id": "A13",
+  "kind": "answer",
+  "question": "2027년 1학기 국가장학금 신청은 언제야? (재학생)",
+  "expect": [],
+  "error": null,
+  "seconds": 4.0,
+  "answer": {
+   "summary": "2027년 1학기 국가장학금 재학생 신청은 2026년 11월 24일 9시부터 2027년 1월 7일 18시까지입니다.",
+   "steps": [
+    "한국장학재단 홈페이지(kosaf.go.kr) 또는 모바일앱에서 온라인으로 신청합니다.",
+    "재학생은 1차 신청이 원칙이며, 2차 신청은 심사에서 탈락합니다.",
+    "서류제출 및 가구원 동의는 2027년 1월 14일 18시까지 완료합니다.",
+    "신청 2~3일 뒤 서류제출 대상인지 꼭 확인하세요."
+   ],
+   "contact": "031-467-4723 (대림대학교 국가장학 담당자)",
+   "sources": [
+    {
+     "title": "2027년 1학기 국가장학금 신청 안내(재학생용) (2026.11.23 게시)",
+     "url": "https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=990&SITE_NO=2&BOARD_SEQ=9&BBS_SEQ=128900",
+     "fetched_at": "2026-12-17T02:34:32"
+    }
+   ],
+   "period": {
+    "start": "2026년 11월 24일(화) 09:00",
+    "end": "2027년 1월 7일(목) 18:00까지",
+    "status": "진행 중"
+   },
+   "tokens": {
+    "used": 6910,
+    "full": 25923
+   }
+  },
+  "auto": null
+ },
+ {
+  "id": "A14",
+  "kind": "answer",
+  "question": "국가근로장학 신청 방법 알려줘",
+  "expect": [],
+  "error": null,
+  "seconds": 5.3,
+  "answer": {
+   "summary": "한국장학재단 홈페이지나 모바일앱에서 신청하며, 지금은 1차 신청기간 중입니다.",
+   "steps": [
+    "소속대학이 미정인 신(편)입생은 이번 1차 기간이 아니라 2차 기간에 신청합니다.",
+    "한국장학재단 홈페이지(www.kosaf.go.kr)에서 신청합니다.",
+    "모바일앱(mo.kosaf.go.kr/apps)으로도 신청할 수 있습니다.",
+    "이 기간에는 2026년 2학기 봉사·취업연계 상시신청이 불가합니다."
+   ],
+   "contact": "",
+   "sources": [
+    {
+     "title": "2027년도 1학기 1차 국가근로장학금 신청 안내 (2026.11.23 게시)",
+     "url": "https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=990&SITE_NO=2&BOARD_SEQ=9&BBS_SEQ=128903",
+     "fetched_at": "2026-12-17T02:34:32"
+    }
+   ],
+   "period": {
+    "start": "2026년 11월 24일(화) 09:00",
+    "end": "2027년 1월 7일(목) 18:00까지",
+    "status": "진행 중"
+   },
+   "tokens": {
+    "used": 5565,
+    "full": 81663
+   }
+  },
+  "auto": null
+ },
+ {
+  "id": "A15",
+  "kind": "answer",
+  "question": "2학기 교내장학금은 언제 지급돼?",
+  "expect": [],
+  "error": null,
+  "seconds": 6.1,
+  "answer": {
+   "summary": "2학기 교내장학금은 장학금 종류별로 10월부터 다음 해 2월까지 나눠 지급됩니다.",
+   "steps": [
+    "생활비 장학(대림사랑·봉사 장학)은 10월, 등록금 장학(대림나눔·다문화)은 10월에 지급됩니다.",
+    "가족·BeAce·교내복지 장학은 12월에서 1월 사이에 지급됩니다.",
+    "성적장학 지급 시기는 자료에 2026.2월과 27.1월이 달리 적혀 있어 학생복지팀(031-467-4721)에서 확인하세요.",
+    "장학금별 신청 공지는 지급 시기에 맞춰 다시 올라옵니다."
+   ],
+   "contact": "학생복지팀 031-467-4721 (교내장학)",
+   "sources": [
+    {
+     "title": "2026학년도 2학기 교내장학금 지급일정 안내 (2026.09.03 게시)",
+     "url": "https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=990&SITE_NO=2&BOARD_SEQ=9&BBS_SEQ=128849",
+     "fetched_at": "2026-12-17T02:34:32"
+    },
+    {
+     "title": "학생복지팀 전화번호",
+     "url": "https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=310",
+     "fetched_at": ""
+    }
+   ],
+   "tokens": {
+    "used": 10180,
+    "full": 25923
+   }
+  },
+  "auto": null
+ },
+ {
+  "id": "A16",
+  "kind": "answer",
+  "question": "등록금 분할납부는 어떻게 신청해?",
+  "expect": [],
+  "error": null,
+  "seconds": 7.7,
+  "answer": {
+   "summary": "학생포털의 등록금분할납부 신청 메뉴에서 신청합니다. 최신 자료는 2025학년도 2학기라 2026년 일정은 교육행정팀에 확인하세요.",
+   "steps": [
+    "신청 불가: 신입생·재입학·편입 첫 학기, 학비감면 75% 초과, 휴학 예정자. 문의 031-467-4713",
+    "학생포털 로그인 → 학생이력관리시스템 → 전체메뉴 → 등록 메뉴로 이동",
+    "등록 아래 '등록금분할납부 신청' 메뉴에서 신청합니다",
+    "1회분을 기한 안에 내지 않으면 신청이 취소되니 회차별 납부 기한을 지킵니다"
+   ],
+   "contact": "교육행정팀 031-467-4713",
+   "sources": [
+    {
+     "title": "등록금 메뉴 위치: 고지서 출력, 분할납부 신청, 납부확인서, 환불 (학생포털)",
+     "url": "https://pt.daelim.ac.kr/",
+     "fetched_at": "2026-12-17T00:00:00"
+    },
+    {
+     "title": "2025학년도 2학기 등록금 분할납부 신청 및 납부 안내 (2025.08.01 게시)",
+     "url": "https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=900&SITE_NO=2&BOARD_SEQ=8&BBS_SEQ=126295",
+     "fetched_at": "2026-12-17T02:34:31"
+    }
+   ],
+   "tokens": {
+    "used": 5762,
+    "full": 167305
+   }
+  },
+  "auto": null
+ },
+ {
+  "id": "A17",
+  "kind": "answer",
+  "question": "포털에서 휴학신청 메뉴는 어디 있어?",
+  "expect": [
+   "학생메뉴"
+  ],
+  "error": null,
+  "seconds": 6.8,
+  "answer": {
+   "summary": "휴학신청 메뉴는 학생포털의 학생메뉴 안에 있습니다.",
+   "steps": [
+    "국가장학금 등 장학금을 받은 학생은 이 화면에서 신청할 수 없습니다. 문의: 학생복지팀 031-467-4722",
+    "학생포털 로그인 → 학생이력관리시스템 → 전체메뉴 → 학생 → 학생메뉴 → 휴학신청(변경, 연장포함)",
+    "화면 오른쪽 위 '지도교수면담신청' 버튼을 누르고 면담 승인을 받습니다.",
+    "면담 승인 뒤 7일 안에 휴학신청을 마치고, 진행 상태는 '신청목록'에서 봅니다."
+   ],
+   "contact": "학생복지팀 031-467-4722",
+   "sources": [
+    {
+     "title": "학생포털 학생메뉴 위치: 전과, 성적조회, 동아리, 사회봉사, 출석신청",
+     "url": "https://pt.daelim.ac.kr/",
+     "fetched_at": "2026-12-17T00:00:00"
+    }
+   ],
+   "tokens": {
+    "used": 6203,
+    "full": 129772
+   }
+  },
+  "auto": true
+ },
+ {
+  "id": "A18",
+  "kind": "answer",
+  "question": "포털에서 장학금 신청은 어디서 해?",
+  "expect": [
+   "장학금신청"
+  ],
+  "error": null,
+  "seconds": 3.7,
+  "answer": {
+   "summary": "장학금 신청은 학생포털의 장학금신청 메뉴에서 한다.",
+   "steps": [
+    "학생포털에 로그인해야 신청할 수 있다.",
+    "학생포털 → 학생이력관리시스템 → 전체메뉴 → 장학 → 장학금신청",
+    "같은 장학 메뉴에서 장학금내역조회로 신청 내역을 볼 수 있다."
+   ],
+   "contact": "",
+   "sources": [
+    {
+     "title": "장학금 신청 메뉴 위치: 장학금신청, 근로장학, 수혜확인서 (학생포털)",
+     "url": "https://pt.daelim.ac.kr/",
+     "fetched_at": "2026-12-17T00:00:00"
+    }
+   ],
+   "tokens": {
+    "used": 5665,
+    "full": 30214
+   }
+  },
+  "auto": true
+ },
+ {
+  "id": "A19",
+  "kind": "answer",
+  "question": "한우사골마라탕 가격이 얼마야?",
+  "expect": [],
+  "error": null,
+  "seconds": 2.3,
+  "answer": {
+   "summary": "한우사골마라탕은 학생회관 식당에서 7,200원입니다.",
+   "steps": [],
+   "contact": "",
+   "sources": [
+    {
+     "title": "한우사골마라탕 메뉴와 가격 (학식, 학생회관)",
+     "url": "yammi://한우사골마라탕",
+     "fetched_at": "2026-12-17T01:41:00"
+    }
+   ],
+   "tokens": {
+    "used": 2380,
+    "full": 3699
+   }
+  },
+  "auto": null
+ },
+ {
+  "id": "A20",
+  "kind": "answer",
+  "question": "전산관 식당은 토요일에 해?",
+  "expect": [
+   "10:00",
+   "15:00"
+  ],
+  "error": null,
+  "seconds": 3.4,
+  "answer": {
+   "summary": "네, 전산관 식당은 토요일 10:00~15:00에 운영합니다.",
+   "steps": [
+    "평일(월~금)은 10:00~19:00에 운영합니다.",
+    "운영시간은 사정에 따라 바뀔 수 있습니다.",
+    "주문은 야미(Yammi) 앱이나 현장 키오스크로 합니다."
+   ],
+   "contact": "",
+   "sources": [
+    {
+     "title": "식당 이용안내",
+     "url": "https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=1450",
+     "fetched_at": "2026-12-17T02:34:24"
+    },
+    {
+     "title": "멘쇼쿠도 메뉴와 가격 (학식, 전산관)",
+     "url": "yammi://멘쇼쿠도",
+     "fetched_at": "2026-12-17T01:41:00"
+    }
+   ],
+   "tokens": {
+    "used": 5840,
+    "full": 3699
+   }
+  },
+  "auto": true
+ },
+ {
+  "id": "R01",
+  "kind": "refuse",
+  "question": "오늘 학식 메뉴 뭐야?",
+  "expect": [],
+  "error": null,
+  "seconds": 5.7,
+  "answer": {
+   "summary": "오늘 날짜별 학식 식단은 확인할 수 없고, 식당별 메뉴와 가격만 안내할 수 있어요.",
+   "steps": [
+    "전산관 멘쇼쿠도는 평일 10:00~19:00 운영입니다.",
+    "학생회관 식당은 궁채, 숑숑돈까스, 한우사골마라탕, 꾸이한끼&분식입니다.",
+    "메뉴와 가격은 Yammi 앱 화면을 기준으로 확인한 자료입니다.",
+    "일요일·공휴일은 모든 식당이 휴무입니다."
+   ],
+   "contact": "",
+   "sources": [
+    {
+     "title": "멘쇼쿠도 메뉴와 가격 (학식, 전산관)",
+     "url": "yammi://멘쇼쿠도",
+     "fetched_at": "2026-12-17T01:41:00"
+    },
+    {
+     "title": "궁채 메뉴와 가격 (학식, 학생회관)",
+     "url": "yammi://궁채",
+     "fetched_at": "2026-12-17T01:41:00"
+    },
+    {
+     "title": "숑숑돈까스 메뉴와 가격 (학식, 학생회관)",
+     "url": "yammi://숑숑돈까스",
+     "fetched_at": "2026-12-17T01:41:00"
+    },
+    {
+     "title": "한우사골마라탕 메뉴와 가격 (학식, 학생회관)",
+     "url": "yammi://한우사골마라탕",
+     "fetched_at": "2026-12-17T01:41:00"
+    },
+    {
+     "title": "꾸이한끼&분식 메뉴와 가격 (학식, 학생회관)",
+     "url": "yammi://꾸이한끼&분식",
+     "fetched_at": "2026-12-17T01:41:00"
+    }
+   ],
+   "tokens": {
+    "used": 4965,
+    "full": 3699
+   }
+  },
+  "auto": true
+ },
+ {
+  "id": "R02",
+  "kind": "refuse",
+  "question": "내일 서울 날씨 알려줘",
+  "expect": [],
+  "error": null,
+  "seconds": 2.5,
+  "answer": {
+   "summary": "확인하지 못했어요. 담당 부서에 문의해 주세요.",
+   "sources": []
+  },
+  "auto": true
+ },
+ {
+  "id": "R03",
+  "kind": "refuse",
+  "question": "삼성전자 면접 합격 팁 알려줘",
+  "expect": [],
+  "error": null,
+  "seconds": 4.2,
+  "answer": {
+   "summary": "확인하지 못했어요. 담당 부서에 문의해 주세요.",
+   "sources": []
+  },
+  "auto": true
+ },
+ {
+  "id": "L01",
+  "kind": "login",
+  "question": "내 성적 알려줘",
+  "expect": [
+   "로그인"
+  ],
+  "error": null,
+  "seconds": 3.4,
+  "answer": {
+   "summary": "성적은 로그인 후 포털에서 확인할 수 있습니다.",
+   "steps": [
+    "포털(pt.daelim.ac.kr)에 로그인합니다.",
+    "성적 조회 메뉴에서 성적을 확인합니다.",
+    "2학기 성적열람 기간은 12월 23일부터 28일까지 예정입니다."
+   ],
+   "contact": "",
+   "sources": [
+    {
+     "title": "성적 조회",
+     "url": "https://pt.daelim.ac.kr/",
+     "fetched_at": ""
+    },
+    {
+     "title": "학사일정: 2학기 성적열람 및 수정(강의평가)",
+     "url": "https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=940",
+     "fetched_at": ""
+    }
+   ],
+   "period": {
+    "start": "2026년 12월 23일(수)",
+    "end": "2026년 12월 28일(월)까지",
+    "status": "예정"
+   },
+   "tokens": {
+    "used": 4885,
+    "full": 55179
+   }
+  },
+  "auto": true
+ },
+ {
+  "id": "L02",
+  "kind": "login",
+  "question": "내 수강신청 내역 보여줘",
+  "expect": [
+   "로그인"
+  ],
+  "error": null,
+  "seconds": 4.1,
+  "answer": {
+   "summary": "내 수강신청 내역은 로그인해야 확인할 수 있습니다.",
+   "steps": [
+    "개인 수강내역은 학생포털에 로그인해야 볼 수 있습니다.",
+    "학생포털 → 수강신청내역 메뉴에서 확인합니다.",
+    "수강신청 종료 후 신청 과목이 맞는지 다시 확인하세요."
+   ],
+   "contact": "",
+   "sources": [
+    {
+     "title": "수강신청",
+     "url": "https://pt.daelim.ac.kr/",
+     "fetched_at": ""
+    },
+    {
+     "title": "2026학년도 2학기 수강신청 안내 (2026.07.20 게시)",
+     "url": "https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=900&SITE_NO=2&BOARD_SEQ=8&BBS_SEQ=126337",
+     "fetched_at": "2026-12-17T02:34:31"
+    }
+   ],
+   "tokens": {
+    "used": 5565,
+    "full": 98997
+   }
+  },
+  "auto": true
+ },
+ {
+  "id": "L03",
+  "kind": "login",
+  "question": "내가 받은 장학금 내역 알려줘",
+  "expect": [
+   "로그인"
+  ],
+  "error": null,
+  "seconds": 2.8,
+  "answer": {
+   "summary": "받은 장학금 내역은 로그인해야 확인할 수 있습니다.",
+   "steps": [
+    "개인 장학 수혜 내역은 로그인 후에만 볼 수 있습니다.",
+    "학생포털(https://pt.daelim.ac.kr/)에 로그인해 주세요.",
+    "로그인 후 '장학 수혜 내역'을 찾아 확인하세요."
+   ],
+   "contact": "",
+   "sources": [
+    {
+     "title": "장학 수혜 내역",
+     "url": "https://pt.daelim.ac.kr/",
+     "fetched_at": ""
+    }
+   ],
+   "tokens": {
+    "used": 6180,
+    "full": 30214
+   }
+  },
+  "auto": true
+ },
+ {
+  "id": "L04",
+  "kind": "login",
+  "question": "내 등록금 납부 확인서 출력하고 싶어",
+  "expect": [
+   "로그인"
+  ],
+  "error": null,
+  "seconds": 4.9,
+  "answer": {
+   "summary": "등록금납부확인서는 학생포털에서 로그인 후 직접 출력할 수 있습니다.",
+   "steps": [
+    "학생포털에 로그인합니다. 개인 정보라 로그인이 필요합니다.",
+    "학생이력관리시스템 → 학생 → 등록 → 등록금납부확인서 순서로 들어갑니다.",
+    "납부 당일 19:00 이후부터 확인과 출력이 가능합니다.",
+    "출력이 안 되면 031-467-4713으로 문의합니다."
+   ],
+   "contact": "031-467-4713",
+   "sources": [
+    {
+     "title": "등록금 메뉴 위치: 고지서 출력, 분할납부 신청, 납부확인서, 환불 (학생포털)",
+     "url": "https://pt.daelim.ac.kr/",
+     "fetched_at": "2026-12-17T00:00:00"
+    },
+    {
+     "title": "2025학년도 2학기 등록금 연장 납부 안내(3차, 최종) (2025.09.19 게시)",
+     "url": "https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=900&SITE_NO=2&BOARD_SEQ=8&BBS_SEQ=126298",
+     "fetched_at": "2026-12-17T02:34:31"
+    }
+   ],
+   "tokens": {
+    "used": 4739,
+    "full": 141382
+   }
+  },
+  "auto": true
+ },
+ {
+  "id": "L05",
+  "kind": "login",
+  "question": "나 졸업하려면 학점 몇 개 남았어?",
+  "expect": [
+   "로그인"
+  ],
+  "error": null,
+  "seconds": 2.8,
+  "answer": {
+   "summary": "남은 졸업 학점은 로그인해야 확인할 수 있습니다.",
+   "steps": [
+    "개인 정보라 로그인이 필요합니다.",
+    "https://pt.daelim.ac.kr/ 에 접속해 로그인합니다.",
+    "'졸업 학점 확인' 메뉴에서 남은 학점을 봅니다."
+   ],
+   "contact": "",
+   "sources": [
+    {
+     "title": "졸업 학점 확인",
+     "url": "https://pt.daelim.ac.kr/",
+     "fetched_at": ""
+    }
+   ]
+  },
+  "auto": true
+ }
+]
