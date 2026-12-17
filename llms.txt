@@ -2,7 +2,7 @@
 
 > Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
 > Covers notices, academic calendar, regulations, scholarships, leave and return, cafeteria and shuttle information for Daelim University (대림대학교) students.
-> The documents are written in Korean. Search with Korean keywords and answer in the language of the question.
+> The documents are English translations of the Korean school pages. The search endpoint indexes the Korean originals, so search with Korean keywords. Answer in the language of the question.
 > Base URL: https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main
 
 ## Start here
@@ -13,33 +13,33 @@ Guide cards are short summaries that contain only sentences checked against the 
 
 ## Guide cards
 
-- [Attendance and absences (출결·결석 안내 카드)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-attendance.md): How many absences are allowed, lateness, excused absences
-- [Cafeteria hours (식당 운영시간 안내 카드)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-cafeteria.md): Student cafeteria, food court, 1,000-won breakfast, convenience store, vacation hours
-- [Wi-Fi, student email and Office 365 (와이파이·학생메일(이메일 주소)·Office 365 안내 카드)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-campus-it.md): How to connect, password change cycle, contact number
-- [Certificates (증명서 발급 안내 카드)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-certificate.md): Enrollment and expected-graduation certificates, how to issue them, self-service machine locations
-- [Course registration (수강 안내 카드)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-course-registration.md): Credit limits per semester, changing or dropping courses (수강포기), retaking courses (재수강)
-- [Field practice registration (winter 2026) (현장실습 수강신청 안내 카드)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-field-practice.md): Application period and notes for expected graduates
-- [Library vacation loans (도서관 장기대출 안내 카드)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-library-loan.md): Eligibility, number of books, loan period, books and comics
-- [Military leave and reserve forces (군휴학·예비군 안내 카드)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-military-leave.md): Documents for enlistment leave, changing or extending leave, reserve-forces report
-- [Micro-degrees, double major and minor (소단위전공·복수전공·부전공 안내 카드)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-minor.md): Double major and minor are not offered; micro-degree credits and how to apply
-- [Graduation credits, requirements and P/F (졸업학점·졸업 요건·P/F 안내 카드)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-pf-graduation.md): Minimum credits to graduate (the number is NOT in the documents), what P/F courses are
-- [Spring 2027 semester schedule (2027학년도 1학기 학사일정 안내 카드)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-schedule-2027-1.md): Course registration dates and key dates before classes start
-- [Dropping a semester: 수강포기 vs 학기취소 (학기 포기·학기취소 안내 카드)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-semester-off.md): How dropping a course, cancelling a semester and taking leave differ
-- [Commuter shuttle bus (통학버스 안내 카드)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-shuttle.md): Anyang Station and Beomgye Station timetable and operating days
-- [Lost student ID card (학생증 분실 재발급 안내 카드)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-student-id.md): Reporting a loss and getting a replacement
-- [Winter session registration (동계 계절학기 수강신청 안내 카드)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-winter-session.md): Application period, eligibility, tuition, refunds
+- [Attendance and absences](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-attendance.md): How many absences are allowed, lateness, excused absences
+- [Cafeteria hours](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-cafeteria.md): Student cafeteria, food court, 1,000-won breakfast, convenience store, vacation hours
+- [Wi-Fi, student email and Office 365](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-campus-it.md): How to connect, password change cycle, contact number
+- [Certificates](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-certificate.md): Enrollment and expected-graduation certificates, how to issue them, self-service machine locations
+- [Course registration](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-course-registration.md): Credit limits per semester, changing or dropping courses, retaking courses
+- [Field practice registration (winter 2026)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-field-practice.md): Application period and notes for expected graduates
+- [Library vacation loans](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-library-loan.md): Eligibility, number of books, loan period, books and comics
+- [Military leave and reserve forces](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-military-leave.md): Documents for enlistment leave, changing or extending leave, reserve-forces report
+- [Micro-degrees, double major and minor](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-minor.md): Double major and minor are not offered; micro-degree credits and how to apply
+- [Graduation credits, requirements and P/F](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-pf-graduation.md): Minimum credits to graduate (the number is NOT in the documents), what P/F courses are
+- [Spring 2027 semester schedule](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-schedule-2027-1.md): Course registration dates and key dates before classes start
+- [Dropping a semester: course drop vs semester cancellation](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-semester-off.md): How dropping a course, cancelling a semester and taking leave differ
+- [Commuter shuttle bus](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-shuttle.md): Anyang Station and Beomgye Station timetable and operating days
+- [Lost student ID card](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-student-id.md): Reporting a loss and getting a replacement
+- [Winter session registration](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-winter-session.md): Application period, eligibility, tuition, refunds
 
 ## Website pages (source text)
 
-- [Commuter shuttle bus (Anyang and Beomgye Station) (통학버스 안내(안양역·범계역))](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/page-coss320.md): collected 2026-12-17
-- [Scholarships (장학 안내)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/page1010.md): collected 2026-12-17
-- [Cafeteria guide (식당 이용안내)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/page1450.md): collected 2026-12-17
-- [Department-based micro-degree programs (학과형 소단위전공과정)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/page5300.md): collected 2026-12-17
-- [Business-based micro-degree programs (사업형 소단위전공과정)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/page5310.md): collected 2026-12-17
-- [Course registration (registration, changes, drop, retake) (수강 안내(수강신청·변경·포기·재수강))](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/page760.md): collected 2026-12-17
-- [Returning from leave (복학 안내)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/page770.md): collected 2026-12-17
-- [Taking a leave of absence (휴학 안내)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/page780.md): collected 2026-12-17
-- [Summer and winter session (계절학기 안내)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/page890.md): collected 2026-12-17
+- [Commuter shuttle bus (Anyang and Beomgye Station)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/page-coss320.md): collected 2026-12-17
+- [Scholarships](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/page1010.md): collected 2026-12-17
+- [Cafeteria guide](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/page1450.md): collected 2026-12-17
+- [Department-based micro-degree programs](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/page5300.md): collected 2026-12-17
+- [Business-based micro-degree programs](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/page5310.md): collected 2026-12-17
+- [Course registration (registration, changes, drop, retake)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/page760.md): collected 2026-12-17
+- [Returning from leave](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/page770.md): collected 2026-12-17
+- [Taking a leave of absence](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/page780.md): collected 2026-12-17
+- [Summer and winter session](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/page890.md): collected 2026-12-17
 
 ## Optional
 

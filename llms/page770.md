@@ -1,39 +1,39 @@
-# 복학 안내
+# Return from Leave (복학) Guide
 
 > Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
 > Source: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=770
 > Collected: 2026-12-17
-> The text below is in Korean, as collected.
+> English translation of the Korean source, made by an AI model. The Korean page at the source link is authoritative.
 
-학적관리
-복학
-휴학
-자퇴
-전과
-학적부정정
-관련규정
-학칙 제31조, 학사규정 제25조, 제26조
-복학안내 게시판 바로가기
-휴학기간이 만료되거나 휴학사유가 해소된 자는 해당학기 개강 후 3주 이내까지 복학신청을 완료해야 합니다.
-구분,복학시기,방법 항목 순으로 복학 신청 안내표
-구분 | 복학시기 | 방 법
-온라인(인터넷) 신청 | 1월중순(1학기), 7월 중순(2학기) | 대학 학생포털시스템에서 신청
-바로가기
-오프라인(학교방문) 신청 | 해당 학과에 방문하여
-복학원서(DownLoad) 작성
-다운로드
-복학예정자 유의사항
-복학신청을 완료해야만 해당학기 수강신청이 가능합니다.
-학과별로 온라인(인터넷) 및 오프라인(학교방문) 복학신청 방법과 일자가 다를 수 있으므로 해당학기 복학안내 공지사항을 참조하기 바랍니다.
-휴학기간 만료 전 조기복학은 온라인(인터넷) 신청이 불가하며 교육행정팀(대학본부 1층)에 직접 방문하여 복학신청을 해야 합니다.
-오프라인(학교방문) 복학 학생은 학과에서 복학원서를 작성 후 복학신청을 해야 합니다.
-복학절차
-STEP 01 신청
-복학신청(신청서작성)
-STEP 02 반 편성
-반 편성
-STEP 03 승인
-교무·인사팀(대학본부 1층)에서
-복학승인
-STEP 04 수강신청
-수강신청
+Academic record management
+Return from leave (복학)
+Leave of absence (휴학)
+Withdrawal
+Department transfer
+Correction of academic records
+Related regulations
+Academic Regulations Article 31, Academic Rules Article 25, Article 26
+Go to the return from leave (복학) guide bulletin board
+Those whose leave of absence (휴학) period has expired or whose reason for leave has ended must complete the return from leave (복학) application within 3 weeks after the start of that semester.
+Return from leave (복학) application guide table, with columns in the order of category, timing of return, method
+Category | Timing of return | Method
+Online (internet) application | Mid-January (1st semester), mid-July (2nd semester) | Apply in the university Student Portal System
+Go
+Offline (school visit) application | Visit the relevant department and
+fill out the return from leave (복학) form (DownLoad)
+Download
+Notes for those planning to return from leave (복학)
+You can register for courses in that semester only after completing the return from leave (복학) application.
+The online (internet) and offline (school visit) application methods and dates may differ by department, so refer to the return from leave (복학) notice for that semester.
+Early return before the leave of absence (휴학) period expires cannot be applied for online (internet), and you must visit the Educational Administration Team (교육행정팀) (Main Building 1st floor) in person to apply.
+Students returning offline (school visit) must fill out the return from leave (복학) form at their department and then apply.
+Return from leave (복학) procedure
+STEP 01 Application
+Return from leave (복학) application (fill out the application form)
+STEP 02 Class assignment
+Class assignment
+STEP 03 Approval
+Return from leave (복학) approval
+by the Academic Affairs Office (교무·인사팀) (Main Building 1st floor)
+STEP 04 Course registration
+Course registration

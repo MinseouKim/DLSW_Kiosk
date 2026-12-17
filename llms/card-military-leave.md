@@ -1,18 +1,17 @@
-# 군휴학·예비군 안내 카드: 입대 휴학 서류, 휴학 변경·연장, 예비군 신고
+# Military Leave and Reserve Forces Guide Card: Documents for Enlistment Leave, Changing or Extending Leave, Reporting to the Reserve Forces
 
 > Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
 > Source: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=780
 > Collected: 2026-12-17
-> The text below is in Korean, as collected.
+> English translation of the Korean source, made by an AI model. The Korean page at the source link is authoritative.
 
-[군휴학 안내 카드] 입대 휴학 (원문: 학적관리 > 휴학 안내 페이지)
-- 휴학 기간: 입영일부터 전역일까지. 복무 기간을 고려해 정한다.
-- 서류: 휴학원서와 입영통지서 또는 병적증명서(입영 예정자). 산업체기능요원은 산업체기능요원 편성확인서. 서류가 미비하면 접수가 거부될 수 있고, 거부 사유는 문자나 신청 이력에서 확인한다.
-- 1학년 1학기에는 휴학할 수 없지만 군 입영과 질병 휴학은 허가될 수 있다.
-- 성적: 입영일이 학기 개시 90일 이후부터 기말고사 종료일 사이면 그 학기 성적을 인정받을 수 있다.
-- 일반휴학(가사·질병) 후 군에 입대하면 반드시 군휴학으로 휴학 변경을 신청해야 한다. 복무 기간이 늘어 군휴학을 연장할 때는 입영통지서 또는 병적증명서가 필요하다.
-- 복학: 휴학 기간이 끝나거나 사유가 없어지면 학기 개시일로부터 3주차까지 복학 신청을 하거나 학기 개시일 30일 전에 휴학을 연장·변경해야 한다. 하지 않으면 미복학 제적이 될 수 있다. (학칙 제33조 제1호)
-- 예비군: 휴학으로 예비군 동원·교육훈련 보류 사유가 없어지면 그날부터 14일 안에 소속 예비군중대에 신고해야 한다. 정당한 사유 없이 신고하지 않으면 예비군법 제15조에 따라 200만원 이하 벌금 또는 구류 처벌을 받을 수 있다.
-- 신청 방법: 학생포털 → 학생이력에서 지도교수 면담 신청 → 면담·승인 → 휴학원서 작성·서류 업로드 → 학부(과)장 승인 → 교무·인사팀(대학본부 1층) 접수. 면담 신청일부터 7일 안에 원서를 쓰지 않으면 절차가 자동 취소된다.
-- 문의: 교육행정팀 학적(휴학·복학·전과) 031-467-4713 (대학본부 1층).
-
+[Military Leave Guide Card] Enlistment leave of absence (source: Academic Records Management > Leave of Absence Guide page)
+- Leave period: From the enlistment date to the discharge date. It is set considering the service period.
+- Documents: Leave of absence application and enlistment notice or military service record certificate (for those expected to enlist). For industrial technical personnel, the industrial technical personnel assignment confirmation. If documents are incomplete, acceptance may be refused, and the reason for refusal can be checked in text messages or the application history.
+- You cannot take a leave of absence (휴학) in the 1st semester of the 1st year, but military enlistment and illness leave may be approved.
+- Grades: If the enlistment date falls between 90 days after the start of the semester and the end date of final exams, you may be credited with that semester's grades.
+- If you enlist in the military after a general leave of absence (family reasons or illness), you must apply for a change of leave to military leave of absence (군휴학). To extend military leave because the service period has increased, the enlistment notice or military service record certificate is required.
+- Re-enrollment (복학): When the leave period ends or the reason no longer applies, you must apply for re-enrollment by the 3rd week from the start of the semester, or extend or change your leave 30 days before the start of the semester. If you do not, you may be dismissed for failure to re-enroll. (University Regulations (학칙) Article 33 Item 1)
+- Reserve forces: When the grounds for deferral of reserve forces mobilization and training due to the leave of absence no longer exist, you must report to your reserve forces company within 14 days from that day. If you do not report without a justifiable reason, you may be punished with a fine of up to 2,000,000 KRW (200만원) or detention under Article 15 of the Reserve Forces Act.
+- How to apply: Student Portal (학생포털) → request an academic advisor interview under Student Records → interview and approval → fill out the leave of absence application and upload documents → approval by the head of the division (department) → submission to the Academic Affairs Office (교무·인사팀) (Main Administration Building (대학본부) 1F). If you do not fill out the application within 7 days of the interview request date, the procedure is automatically cancelled.
+- Inquiries: Educational Administration Team (교육행정팀) academic records (leave of absence, re-enrollment, change of major) 031-467-4713 (Main Administration Building 1F).

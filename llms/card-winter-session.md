@@ -1,21 +1,20 @@
-# 동계 계절학기 수강신청 안내 카드: 겨울 계절학기 신청 기간, 대상, 수강료, 환불
+# Winter Session (계절학기) Course Registration Guide Card: Winter Session Application Period, Eligibility, Tuition, Refunds
 
 > Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
 > Source: https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=900&SITE_NO=2&BOARD_SEQ=8&BBS_SEQ=126345
 > Collected: 2026-12-17
-> The text below is in Korean, as collected.
+> English translation of the Korean source, made by an AI model. The Korean page at the source link is authoritative.
 
-[계절학기 안내 카드] 2026학년도 동계 계절학기 (원문: 2026학년도 동계 계절학기 수강신청 안내 공지, 2026.11.27 게시)
-- 신청 대상과 기간은 졸업 시기에 따라 다르다.
-  · 2027년 2월 졸업예정자(2년제 4학기·3년제 6학기를 모두 이수한 학생): 2026-12-28(월) 15:00 ~ 12-30(수) 15:00, 학생포털시스템에서 온라인 신청. 아직 시작 전이다.
-  · 2027년 8월 졸업예정자(2년제 3학기·3년제 5학기를 이수 중인 학생): 2026-12-11(금) 18:00까지, 수기용 수강신청원을 학과에 내고 담당자 승인 뒤 확정한다. 이 기간은 지났다.
-- 개설 과목: 이러닝 강좌 6개 (장애인복지와 사회다양성, 글로벌 비즈니스를 위한 와인 미학, AI와 문제해결, 미식 인문학, 기록 나를 만드는 힘, 시민생활과 법).
-- 등록금 출력·납부: 2027-01-04(월) 10:00 ~ 01-06(수) 15:00, 매일 09:00~15:00, 우리은행. 미납하면 수강신청이 취소된다.
-- 수강신청 포기: 2027-01-05(화) 15:00까지. 기한 안에 포기하면 수강료를 전액 환불한다. 수강 환불 신청서를 대학본부 1층 교무 인사팀에 낸다. 폐강되면 환불된다.
-- 수업: 2026-12-31(목) ~ 2027-01-13(수) 2주간 비대면 온라인. 시험은 01-13 실시간 비대면.
-- 학점·수강료: 재학 중 최대 9학점, 학점당 80,000원(감면·면제 없음). 이수한 학점은 졸업학점에 포함된다.
-- 성적 열람·정정: 2027-01-18(월) 10:00 ~ 01-19(화) 15:00. 강의평가(01-13 ~ 01-19 23:00)를 마쳐야 성적을 볼 수 있다.
-- 폐강: 신청 인원이 10명 이하면 폐강될 수 있다. 시험을 안 보거나 3학점은 11강, 2학점은 7강을 넘게 결석하면 F 학점이다.
-- 현장실습 겨울학기 신청(11-23 ~ 11-27)과는 다른 공지다. 두 기간을 섞지 않는다.
-- 문의: 수강신청 교육행정팀 031-467-4714, 환불 031-467-4713, 수업 031-467-4712.
-
+[Session Guide Card] 2026 Academic Year Winter Session (계절학기) (Source: 2026 Academic Year Winter Session Course Registration Guide notice, posted 2026.11.27)
+- Eligibility and period differ depending on your graduation timing.
+  · Those expected to graduate in February 2027 (students who have completed all 4 semesters of a 2-year program or 6 semesters of a 3-year program): 2026-12-28(Mon) 15:00 ~ 12-30(Wed) 15:00, apply online through the Student Portal System. It has not started yet.
+  · Those expected to graduate in August 2027 (students currently completing the 3rd semester of a 2-year program or the 5th semester of a 3-year program): By 2026-12-11(Fri) 18:00, submit the manual course registration form to your department, and it is confirmed after approval by the person in charge. This period has passed.
+- Courses offered: 6 e-learning courses (Welfare for People with Disabilities and Social Diversity, Wine Aesthetics for Global Business, AI and Problem Solving, Gastronomic Humanities, Recording: The Power to Make Yourself, Civic Life and Law).
+- Tuition printing and payment: 2027-01-04(Mon) 10:00 ~ 01-06(Wed) 15:00, daily 09:00~15:00, Woori Bank. If unpaid, the course registration is cancelled.
+- Course drop (수강포기): By 2027-01-05(Tue) 15:00. If you drop within the deadline, the tuition is fully refunded. Submit the course refund application to the Academic Affairs Office (교무·인사팀) on the 1st floor of the Main Building. If a course is cancelled, a refund is given.
+- Classes: 2026-12-31(Thu) ~ 2027-01-13(Wed), 2 weeks, non-face-to-face online. The exam is on 01-13, real-time non-face-to-face.
+- Credits and tuition: Up to 9 credits during enrollment, 80,000 KRW (80,000원) per credit (no reduction or exemption). Credits earned are included in graduation credits.
+- Grade viewing and correction: 2027-01-18(Mon) 10:00 ~ 01-19(Tue) 15:00. You must complete the course evaluation (01-13 ~ 01-19 23:00) to view grades.
+- Course cancellation: A course may be cancelled if 10 or fewer students apply. You receive an F if you do not take the exam or if you are absent more than 11 lectures for a 3-credit course or 7 lectures for a 2-credit course.
+- This is a different notice from the field practice winter semester application (11-23 ~ 11-27). Do not mix the two periods.
+- Inquiries: Course registration Educational Administration Team (교육행정팀) 031-467-4714, refunds 031-467-4713, classes 031-467-4712.

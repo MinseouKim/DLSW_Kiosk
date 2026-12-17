@@ -1,39 +1,39 @@
-# 계절학기 안내
+# Summer/Winter Session (계절학기) Guide
 
 > Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
 > Source: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=890
 > Collected: 2026-12-17
-> The text below is in Korean, as collected.
+> English translation of the Korean source, made by an AI model. The Korean page at the source link is authoritative.
 
-계절학기
-계절학기
-대림대학교 계절학기 관련 정보 및 자료를 확인해 보실 수 있습니다.
-관련규정 : 학칙 제14조 2항(학기) 및 제38조(집중수업), 계절학기 시행지침
-계절학기 게시판 보기
-계절학기 개설
-개설시기 : 동·하계 방학을 이용
-개설기간 : 계절학기 수강신청 후 3주(15일)간 편성 (개설기간 내에 현장실습을 진행해야 하는 경우 계절학기 수강을 할 수 없음)
-개설과목 : 전공 또는 교양과목
-수강신청 인원이 10명 이하인 교과목의 경우 폐강할 수 있음
-계절학기 수강신청
-수강신청 : 6월, 12월 종강 후 지정된 일자(세부 일정은 별도 공지)
-수강신청 대상 : 계절학기는 정규학기(2년제 4학기, 3년제 6학기)를 모두 이수한 학생에 한하여 수강할 수 있다.
-수강 신청 인원은 강좌에 따라 제한함
-수강신청 학점 : 최대 9학점(계절학기로 취득할 수 있는 학점은 총 9학점임)
-수강절차
-STEP 01 교육행정팀
-수강 신청서 교부
-STEP 02 수강신청자
-수강 신청서 작성 및 확인
-STEP 03 교육행정팀
-계절학기 수강신청
-STEP 04 수강신청자
-수강료 납부 후 수강
-계절학기 성적
-계절학기에서 이수한 학점은 졸업이수학점에 포함되지만 당해학기 성적에서 제외
-출결, 시험, 평가 등의 성적평가는 정규학기와 동일하게 운영
-계절학기 수강료(감면이나 면제되지 않음)
-수강료 : 학점단위로 부과(1학점 당 8만원)
-3학점신청,6학점신청,9학점신청 항목 순으로 계절학기 수강료 안내표
-3학점 신청 | 6학점 신청 | 9학점 신청
-24만원 | 48만원 | 72만원
+Summer/winter session (계절학기)
+Summer/winter session (계절학기)
+You can find information and materials related to the Daelim University summer/winter session (계절학기).
+Related regulations: Academic Regulations Article 14 Paragraph 2 (Semesters) and Article 38 (Intensive Classes), summer/winter session (계절학기) implementation guidelines
+View the summer/winter session (계절학기) bulletin board
+Opening of summer/winter sessions (계절학기)
+Timing: Uses the winter and summer breaks
+Duration: Scheduled for 3 weeks (15 days) after course registration for the summer/winter session (계절학기) (if you must do field practice within the session period, you cannot take the summer/winter session (계절학기))
+Courses: Major or general education courses
+Courses with 10 or fewer registered students may be cancelled
+Summer/winter session (계절학기) course registration
+Registration: On designated dates after the end of the June and December semesters (detailed schedule announced separately)
+Eligibility: The summer/winter session (계절학기) can be taken only by students who have completed all regular semesters (4 semesters for a 2-year program, 6 semesters for a 3-year program).
+The number of registered students is limited depending on the course
+Registration credits: Up to 9 credits (the total credits that can be earned through the summer/winter session (계절학기) is 9 credits)
+Registration procedure
+STEP 01 Educational Administration Team (교육행정팀)
+Hands out the course registration form
+STEP 02 Applicant
+Fills out and confirms the course registration form
+STEP 03 Educational Administration Team (교육행정팀)
+Registers for the summer/winter session (계절학기) courses
+STEP 04 Applicant
+Pays the course fee and then attends the course
+Summer/winter session (계절학기) grades
+Credits completed in the summer/winter session (계절학기) are included in the credits required for graduation but are excluded from that semester's grades
+Grading of attendance, exams, evaluations, etc. is operated the same as in regular semesters
+Summer/winter session (계절학기) course fee (no reduction or exemption)
+Course fee: Charged per credit (80,000 KRW (8만원))
+Guide table of summer/winter session (계절학기) course fees, with columns in the order of 3 credits, 6 credits, 9 credits
+3 credits | 6 credits | 9 credits
+240,000 KRW (24만원) | 480,000 KRW (48만원) | 720,000 KRW (72만원)

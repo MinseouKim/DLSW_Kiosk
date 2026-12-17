@@ -1,21 +1,20 @@
-# 수강 안내 카드: 한 학기 몇 학점 들을 수 있는지, 수강 변경, 수강포기, 재수강 방법
+# Course Registration Guide Card: How Many Credits per Semester, Course Changes, Course Drop, Retaking Courses
 
 > Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
 > Source: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=760
 > Collected: 2026-12-17
-> The text below is in Korean, as collected.
+> English translation of the Korean source, made by an AI model. The Korean page at the source link is authoritative.
 
-[수강 안내 카드] 수강신청·변경·포기·재수강 (원문: 대학 홈페이지 학적 > 수강 안내 페이지)
-- 신청 시기: 1학기는 2월, 2학기는 8월. 일정은 방학 중 홈페이지 행정부서 공지에 미리 올라온다.
-- 신청 방법: 학생포털시스템에 로그인해 인터넷으로 신청한다. 전문학사는 학생포털 학사행정, 전공심화는 학생포털 전공심화 메뉴. 먼저 지도교수와 상담하고, 신청 뒤 학생포털에서 수강신청확인원을 본인이 확인한다. 포털 프로그램 문의는 031-467-4790.
-- 학기당 신청 학점(전문학사, 재수강 학점 포함): 2021학번부터 12~20학점, 2019~2020학번 12~21학점, 2018학번까지 12~24학점. 이것은 한 학기에 신청하는 학점 범위이고 졸업에 필요한 총학점이 아니다.
-- 수강신청 기간에는 본인이 직접 바꿀 수 있다. 이후 정정 기간에는 학과 사무실에서 지도에 따라 전공·교양 과목을 바꿀 수 있다.
-- 수강 변경: 정정 기간이 끝난 뒤 시간표 변경이나 폐강이 있을 때 개강 후 3주 안에 변경원을 낸다. 변경원은 교무·인사팀(대학본부 1층)이나 학과 사무실에서 받아 담당교수 확인, 지도교수·학과장 확인 뒤 원스톱지원실에 낸다.
-- 수강포기: 개강일부터 4주 안에 포기원을 낸다. 2026학년도 2학기 공지에는 09-28 14:00까지, 최소 수강학점을 넘는 학점만 포기할 수 있다고 적혀 있다. 교무·인사팀(대학본부 1층)이나 학과 사무실에서 포기원을 받아 담당교수 확인, 지도교수·학과장 확인 뒤 교무·인사팀에 낸다. 포기한 과목은 '미승인' 처리되고 학생포털에서 확인한다.
-- 재수강: 이미 들은 과목이 C+ 이하일 때 할 수 있다고 적혀 있다. 같은 페이지의 다른 문장은 재수강을 'F학점 과목을 다시 듣는 것'이라고 적어 서로 다르므로 학과나 교육행정팀에 확인한다. 재수강 학점은 그 학기 신청 학점 범위 안에서 신청한다. 기존 수강신청 화면에서 재수강 과목을 신청할 수 있다. 재수강 성적을 받으면 이전 성적은 성적표에서 삭제되고 그 학기의 평점평균 계산에서 빠진다.
-- 수업연한 초과자: 학과 상담 뒤 온라인으로 신청하거나 수기용 수강신청서를 교무·인사팀에 내고, 학생포털에서 등록금 고지서를 출력해 납부해야 끝난다. 수강 학점별 등록금(2022학년도부터)은 해당 학기 등록금의 1~3학점 1/6, 4~6학점 1/4, 7~10학점 1/2, 11~15학점 3/4, 16학점 이상 전액이다. 2021학년도 2학기까지는 구간이 달라서 7~12학점 1/2, 13~18학점 3/4, 19학점 이상 전액이다.
-- 교양 과목은 강좌별 인원 제한이 있다. 교양 문의 031-467-4552~4 (교육혁신센터).
-- 계절학기: 재학 중 총 9학점까지 들을 수 있고 신청 인원이 10명 이하면 폐강될 수 있다. 수강신청한 과목은 시간표 변경이나 폐강 같은 사유가 없으면 마음대로 바꿀 수 없다.
-- 전공심화(학사학위) 과정의 학기당 신청 학점은 2021학번부터 10학점 이상, 2018학번까지는 10학점(졸업학기 8학점) 이상이다.
-- 문의: 수강·성적 교육행정팀 031-467-4714 (대학본부 1층).
-
+[Course Registration Guide Card] Course registration, change, drop, retake (source: university website, Academic Records > Course Registration Guide page)
+- Registration period: February for the 1st semester, August for the 2nd semester. The schedule is posted in advance in the administrative department notices on the website during vacation.
+- How to register: Log in to the Student Portal system (학생포털시스템) and register online. For associate degree students, use Student Portal Academic Administration; for advanced major program students, use the Student Portal advanced major program menu. First consult your academic advisor, and after registering, check your course registration confirmation yourself on the Student Portal. For portal program inquiries: 031-467-4790.
+- Credits per semester (associate degree, including retake credits): from student ID year 2021 (2021학번) onward 12~20 credits, student ID years 2019~2020 12~21 credits, up to student ID year 2018 12~24 credits. This is the range of credits you register for in one semester, not the total credits required for graduation.
+- During the course registration period you can make changes yourself. In the later adjustment period, the department office can change major and general education courses under guidance.
+- Course change (수강 변경): If there is a timetable change or course cancellation after the adjustment period ends, submit a change application within 3 weeks after the start of classes. Get the change application from the Academic Affairs Office (교무·인사팀) (Main Administration Building (대학본부) 1F) or the department office, get confirmation from the instructor in charge and then from the academic advisor and department head, and submit it to the One-Stop Support Office (원스톱지원실).
+- Course drop (수강포기): Submit a drop application within 4 weeks of the first day of classes. The notice for the 2nd semester of the 2026 academic year states by 09-28 14:00, and only credits above the minimum registered credits can be dropped. Get the drop application from the Academic Affairs Office (Main Administration Building 1F) or the department office, get confirmation from the instructor in charge and then from the academic advisor and department head, and submit it to the Academic Affairs Office. Dropped courses are processed as "not approved" and can be checked on the Student Portal.
+- Retaking courses: It is stated that you can retake a course when your previous grade was C+ or lower. Another sentence on the same page describes retaking as "retaking an F-grade course", so they differ; check with your department or the Educational Administration Team (교육행정팀). Retake credits are registered within that semester's credit range. You can register for retake courses on the existing course registration screen. When you receive the retake grade, the previous grade is deleted from the transcript and excluded from that semester's GPA calculation.
+- Students exceeding the program length: After consulting your department, register online or submit a handwritten course registration form to the Academic Affairs Office, then print the tuition bill from the Student Portal and pay it to complete the process. Tuition by registered credits (from the 2022 academic year) is, of that semester's tuition, 1/6 for 1~3 credits, 1/4 for 4~6 credits, 1/2 for 7~10 credits, 3/4 for 11~15 credits, and the full amount for 16 credits or more. Up to the 2nd semester of the 2021 academic year the ranges differ: 1/2 for 7~12 credits, 3/4 for 13~18 credits, and the full amount for 19 credits or more.
+- General education courses have enrollment limits per course. General education inquiries 031-467-4552~4 (Educational Innovation Center (교육혁신센터)).
+- Seasonal semester (계절학기): You can take up to 9 credits in total while enrolled, and a course may be cancelled if 10 or fewer students register. Courses you have registered for cannot be changed at will unless there is a reason such as a timetable change or course cancellation.
+- Credits per semester in the advanced major program (bachelor's degree): from student ID year 2021 onward 10 credits or more; up to student ID year 2018, 10 credits or more (8 credits in the graduating semester).
+- Inquiries: Course registration and grades: Educational Administration Team 031-467-4714 (Main Administration Building 1F).

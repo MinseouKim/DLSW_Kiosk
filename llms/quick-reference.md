@@ -133,38 +133,38 @@ LLMs often fill gaps with plausible details. Use only what the linked documents 
 2. If several cards match, read them all and answer from the one whose title names the exact topic.
 3. If none match, search with the server's `/llms/search.md?q=keyword` or the MCP tool `mcp_daelim_search_info` (a running server is needed). If the search finds nothing, say it is not in the documents and give the closest office.
 
-### Student keywords (Korean) → card
+### What the student asks about → card
 
-| Keywords in the question | Card |
+| Topics in the question | Card |
 |---|---|
-| 결석 몇 번까지, 지각, 출석인정 | [Attendance and absences](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-attendance.md) |
-| 학식·방학·푸드코트·천원의 아침밥·편의점·전산관 식당 | [Cafeteria hours](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-cafeteria.md) |
-| 접속 방법, 비밀번호 변경 주기, 문의 번호 | [Wi-Fi, student email and Office 365](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-campus-it.md) |
-| 졸업예정증명서·재학증명서 발급 방법과 무인증명발급기 위치 | [Certificates](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-certificate.md) |
-| 한 학기 몇 학점 들을 수 있는지, 수강 변경, 수강포기, 재수강 방법 | [Course registration](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-course-registration.md) |
-| 2026학년도 겨울학기 신청 기간과 졸업 대상자 주의 | [Field practice registration (winter 2026)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-field-practice.md) |
-| 방학 장기대출 대상, 권수, 기간, 도서·만화 | [Library vacation loans](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-library-loan.md) |
-| 입대 휴학 서류, 휴학 변경·연장, 예비군 신고 | [Military leave and reserve forces](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-military-leave.md) |
-| 마이크로디그리 학점, 신청 방법 | [Micro-degrees, double major and minor](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-minor.md) |
-| 졸업 최저 이수학점(숫자는 자료에 없음), P/F 과목이 뭔지 | [Graduation credits, requirements and P/F](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-pf-graduation.md) |
-| 2027년 1학기 수강신청 일정, 개강 전 주요 일정 | [Spring 2027 semester schedule](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-schedule-2027-1.md) |
-| 학기 포기, 수강신청 포기, 학기취소원 | [Dropping a semester: 수강포기 vs 학기취소](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-semester-off.md) |
-| 안양역 범계역 통학버스 시간표와 운행 요일 | [Commuter shuttle bus](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-shuttle.md) |
-| 학생증 잃어버렸을 때 신고와 재교부 | [Lost student ID card](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-student-id.md) |
-| 겨울 계절학기 신청 기간, 대상, 수강료, 환불 | [Winter session registration](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-winter-session.md) |
+| How many absences are allowed, lateness, excused absences | [Attendance and absences](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-attendance.md) |
+| Student cafeteria, food court, 1,000-won breakfast, convenience store, vacation hours | [Cafeteria hours](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-cafeteria.md) |
+| How to connect, password change cycle, contact number | [Wi-Fi, student email and Office 365](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-campus-it.md) |
+| Enrollment and expected-graduation certificates, how to issue them, self-service machine locations | [Certificates](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-certificate.md) |
+| Credit limits per semester, changing or dropping courses, retaking courses | [Course registration](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-course-registration.md) |
+| Application period and notes for expected graduates | [Field practice registration (winter 2026)](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-field-practice.md) |
+| Eligibility, number of books, loan period, books and comics | [Library vacation loans](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-library-loan.md) |
+| Documents for enlistment leave, changing or extending leave, reserve-forces report | [Military leave and reserve forces](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-military-leave.md) |
+| Double major and minor are not offered; micro-degree credits and how to apply | [Micro-degrees, double major and minor](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-minor.md) |
+| Minimum credits to graduate (the number is NOT in the documents), what P/F courses are | [Graduation credits, requirements and P/F](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-pf-graduation.md) |
+| Course registration dates and key dates before classes start | [Spring 2027 semester schedule](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-schedule-2027-1.md) |
+| How dropping a course, cancelling a semester and taking leave differ | [Dropping a semester: course drop vs semester cancellation](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-semester-off.md) |
+| Anyang Station and Beomgye Station timetable and operating days | [Commuter shuttle bus](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-shuttle.md) |
+| Reporting a loss and getting a replacement | [Lost student ID card](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-student-id.md) |
+| Application period, eligibility, tuition, refunds | [Winter session registration](https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main/llms/card-winter-session.md) |
 
-When searching, use Korean keywords. The documents are Korean, so an English keyword returns nothing: search 복수전공, not "double major".
+The search endpoint indexes the Korean originals, so an English keyword returns nothing there: search `복수전공`, not "double major". Korean terms appear in parentheses in the documents so they can be matched.
 
 ### Terms that are easy to confuse
 
 | Term | Meaning in the documents |
 |---|---|
-| 휴학 | Taking a semester or more off. See `page780` (leave) and `card-military-leave`. |
-| 학기취소 | Cancelling a semester. Only for returning students whose previous GPA was below 1.6. |
-| 수강포기 | Dropping courses within the first weeks of a semester. Not the same as 학기취소. |
-| 복수전공, 부전공 | Reported as not offered (academic affairs office reply, date unknown). The documents describe 소단위 전공 (micro-degree) instead, and one program recognizes an advanced micro-degree as a minor. |
-| 계절학기 | Summer or winter session, with its own registration notice. |
-| 재수강 | Retaking a course. The documents disagree on the grade condition (C+ or lower vs F). Say so and give the office. |
+| Leave of absence (휴학) | Taking a semester or more off. See `page780` (leave) and `card-military-leave`. |
+| Semester cancellation (학기취소) | Cancelling a semester. Only for returning students whose previous GPA was below 1.6. |
+| Course drop (수강포기) | Dropping courses within the first weeks of a semester. Not the same as semester cancellation. |
+| Double major (복수전공), minor (부전공) | Reported as not offered (academic affairs office reply, date unknown). The documents describe micro-degrees (소단위전공) instead, and one program recognizes an advanced micro-degree as a minor. |
+| Summer/winter session (계절학기) | Has its own registration notice. |
+| Course retake (재수강) | Retaking a course. The documents disagree on the grade condition (C+ or lower vs F). Say so and give the office. |
 
 ## 5. Question Entry Points
 
@@ -210,9 +210,9 @@ Even after the topic is set, each one has caveats. The facts are in the cards. T
 
 | Topic | Caveat |
 |---|---|
-| Cafeteria (`card-cafeteria`) | The table columns are weekday, Saturday, location. '미운영' under Saturday does not mean closed on weekdays. Vacation hours are not announced, so give the office. |
+| Cafeteria (`card-cafeteria`) | The table columns are weekday, Saturday, location. 'Not operated (미운영)' under the Saturday column does not mean closed on weekdays. Vacation hours are not announced, so give the office. |
 | Graduation credits (`card-pf-graduation`) | The minimum number is not in the documents. 12~20 is the per-semester range, and the 30/72/108 figures are certificate thresholds, not graduation credits. |
-| Course registration (`card-course-registration`) | The credit range depends on the admission year. The retake condition differs inside the same page. Dropping a course is not 학기취소. |
+| Course registration (`card-course-registration`) | The credit range depends on the admission year. The retake condition differs inside the same page. Dropping a course is not semester cancellation (학기취소). |
 | Micro-degrees (`card-minor`) | Double major and minor are reported as not offered (office reply, date unknown). Micro-degree credits are not counted toward the major's graduation credits. Whether they count toward total credits is not in the documents. |
 | Shuttle bus (`card-shuttle`) | Weekdays only and no service during vacation. Some stop names come from images, so say so. |
 | Winter session and field practice | Separate notices with separate application periods. |
@@ -241,10 +241,10 @@ Patterns that LLMs often get wrong when answering about the school.
 | Wrong pattern | Correct pattern |
 |---|---|
 | Mixing the periods of different notices | Summer/winter session and field-practice registration are separate notices. Use only the notice whose title names the topic asked about. |
-| Missing a table's column header | In the cafeteria table, '미운영' can mean Saturday only. Read the column names and answer weekdays and Saturday separately. |
-| Reading an eligibility condition backwards | '~이 없는 자' means anyone WITH that reason is excluded. Copy the condition verbatim instead of paraphrasing it. |
-| Using numbers from a table that does not apply | Credits in the 산업체 위탁 / P-TECH / 학사학위 tables do not apply to regular students. |
-| Treating similar systems as the same | 학기취소 (only for returning students whose previous GPA was below 1.6) is not dropping a semester. Taking a semester off is 휴학. |
+| Missing a table's column header | In the cafeteria table, 'not operated (미운영)' can mean Saturday only. Read the column names and answer weekdays and Saturday separately. |
+| Reading an eligibility condition backwards | 'Those who have no ~ (~이 없는 자)' means anyone WITH that reason is excluded. Copy the condition verbatim instead of paraphrasing it. |
+| Using numbers from a table that does not apply | Credits in the industry-commissioned, P-TECH and bachelor's-degree tables do not apply to regular students. |
+| Treating similar systems as the same | Semester cancellation (학기취소, only for returning students whose previous GPA was below 1.6) is not dropping a course. Taking a semester off is a leave of absence (휴학). |
 | Mixing up credits per semester and credits to graduate | 12~20 credits is the per-semester registration range. It is not the graduation requirement. |
 | Calling 'not started yet' 'closed' | If the period starts after today, say it has not started. Say 'closed' only when its end is before today. |
 | Answering a Korean question in English | Reply in the language of the question. Keep Korean terms exactly as written in the source. |

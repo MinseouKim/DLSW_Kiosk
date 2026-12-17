@@ -1,14 +1,13 @@
-# 학기 포기·학기취소 안내 카드: 학기 포기, 수강신청 포기, 학기취소원
+# Semester Drop and Semester Cancellation (학기취소) Guide Card: Giving Up a Semester, Course Registration Drop, Semester Cancellation Form
 
 > Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
 > Source: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=2840
 > Collected: 2026-12-17
-> The text below is in Korean, as collected.
+> English translation of the Korean source, made by an AI model. The Korean page at the source link is authoritative.
 
-[학사 안내 카드] 학기 포기·학기취소 (원문: 학사 규정 제17조의1, 학사일정 공지)
-- 수강신청 포기는 신청한 과목을 빼는 것이다. 개강일부터 4주 안에 포기원을 교무·인사팀(대학본부 1층)에 낸다. 2026학년도 2학기 공지에는 포기 기간이 09-01 ~ 09-28 14:00까지이고, 그 뒤에는 포기할 수 없으며 최소 수강학점을 넘는 학점만 포기할 수 있다고 적혀 있다. 학사일정에는 1학기 03-27, 2학기 09-23이 포기 마감으로 나와 있어 공지와 다르다. 다음 학기 날짜는 학사일정을 확인한다.
-- 학기취소는 복학할 때만 쓸 수 있다. 복학 직전 학기 평점평균이 1.6 미만이면 복학 학기를 조정하고, 이미 딴 학점을 모두 취소한 뒤 다시 수강신청할 수 있다. 취소된 학기는 수업연한에서 빠진다. (제17조의1 ①)
-- 학기취소 신청: 수강신청 기간 안에 학기취소원을 지도교수와 학부(과)장을 거쳐 교무처에 내고, 교무처장의 승인을 받는다. (제17조의1 ②)
-- 한 학기 전체를 쉬려는 것이면 휴학 신청이다. 휴학 절차는 휴학 안내를 확인한다.
-- 문의: 학적(휴학·복학) 교육행정팀 031-467-4713 (대학본부 1층).
-
+[Academic Guide Card] Semester Drop and Semester Cancellation (학기취소) (Source: Academic Rules Article 17-1, academic calendar notice)
+- A course drop (수강포기) means removing courses you registered for. Submit the drop form to the Academic Affairs Office (교무·인사팀) (Main Building 1st floor) within 4 weeks of the first day of classes. The 2026 academic year 2nd semester notice says the drop period is 09-01 ~ 09-28 14:00, that you cannot drop after that, and that you can only drop credits above the minimum registration credits. The academic calendar lists the drop deadlines as 03-27 for the 1st semester and 09-23 for the 2nd semester, which differs from the notice. Check the academic calendar for next semester's dates.
+- Semester cancellation (학기취소) can be used only when returning from leave (복학). If the grade point average of the semester immediately before your return is below 1.6, the semester of return is adjusted, and you can cancel all credits already earned and register for courses again. The cancelled semester is excluded from the standard period of study. (Article 17-1 ①)
+- Semester cancellation (학기취소) application: During the course registration period, submit the semester cancellation form through your advising professor and the head of the division (department) to the Office of Academic Affairs (교무처), and obtain approval from the Dean of Academic Affairs (교무처장). (Article 17-1 ②)
+- If you want to take a whole semester off, that is a leave of absence (휴학) application. Check the leave of absence (휴학) guide for the procedure.
+- Inquiries: Academic records (leave of absence (휴학) and return from leave (복학)) Educational Administration Team (교육행정팀) 031-467-4713 (Main Building 1st floor).

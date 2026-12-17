@@ -1,15 +1,14 @@
-# 도서관 장기대출 안내 카드: 방학 장기대출 대상, 권수, 기간, 도서·만화
+# Library Long-Term Loan Guide Card: Eligibility, Number of Books, Period, Books and Comics for Vacation Long-Term Loans
 
 > Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
 > Source: https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=30&SITE_NO=2&BOARD_SEQ=1&BBS_SEQ=128499
 > Collected: 2026-12-17
-> The text below is in Korean, as collected.
+> English translation of the Korean source, made by an AI model. The Korean page at the source link is authoritative.
 
-[도서관 안내 카드] 방학 장기대출 (원문: [수암도서관] 도서 및 만화 시리즈 장기대출서비스 안내 공지, 2026.12.07 게시)
-- 운영 기간: 2026-12-07(월) ~ 2027-02-05(금). 대출한 책은 2027-03-05(금) 개강주까지 13주 동안 빌릴 수 있다.
-- 도서: 1인 10권(기존보다 3권 늘었다). 수암관 4층 도서관 종합자료실에서 대출할 때 장기대출을 요청한다.
-- 만화 시리즈: 1인 최대 20권, 한 시리즈를 10권 이상 빌려야 하고 10권 미만 시리즈는 전 권을 빌릴 때 가능하다. 수암관 3층 러닝커먼스에서 요청한다.
-- 대상은 공지에 '대림대학교 재학생', '휴학이나 자퇴, 2027년도 2월 졸업 예정이 없는 자', '연체·대출정지가 없는 자' 세 가지로 적혀 있다. 휴학·자퇴 예정자와 2027년 2월 졸업 예정자는 대상에서 빠지는 것으로 읽힌다.
-- 졸업생의 도서관 이용 가능 여부는 수집한 자료에서 확인하지 못했다. 도서관에 문의한다.
-- 문의: 도서관 4층 행정지원 031-467-4773 (수암관 4층).
-
+[Library Guide Card] Vacation long-term loan (source: [Suam Library (수암도서관)] Notice on long-term loan service for books and comic series, posted 2026.12.07)
+- Operating period: 2026-12-07(Mon) ~ 2027-02-05(Fri). Books borrowed can be kept for 13 weeks until the opening week on 2027-03-05(Fri).
+- Books: 10 per person (3 more than before). Request the long-term loan when borrowing at the Library General Reference Room on the 4th floor of Suam Hall (수암관).
+- Comic series: Up to 20 per person, you must borrow 10 or more volumes of one series, and a series with fewer than 10 volumes is possible only if you borrow all volumes. Request at the Learning Commons on the 3rd floor of Suam Hall.
+- The notice lists three eligibility conditions: "enrolled students of Daelim University", "persons with no plan for leave of absence or withdrawal or graduation in February of 2027", and "persons with no overdue items or loan suspension". It reads as though those planning leave of absence or withdrawal and those expected to graduate in February 2027 are excluded.
+- Whether graduates can use the library could not be confirmed in the collected materials. Ask the library.
+- Inquiries: Library 4F administrative support 031-467-4773 (Suam Hall 4F).

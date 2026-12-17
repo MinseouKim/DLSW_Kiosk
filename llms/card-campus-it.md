@@ -1,15 +1,14 @@
-# 와이파이·학생메일(이메일 주소)·Office 365 안내 카드: 접속 방법, 비밀번호 변경 주기, 문의 번호
+# Wi-Fi, Student Email (Email Address), and Office 365 Guide Card: How to Connect, Password Change Cycle, Inquiry Numbers
 
 > Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
 > Source: https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=30&SITE_NO=2&BOARD_SEQ=1&BBS_SEQ=126546
 > Collected: 2026-12-17
-> The text below is in Korean, as collected.
+> English translation of the Korean source, made by an AI model. The Korean page at the source link is authoritative.
 
-[학교 전산 안내 카드] 와이파이·학생메일·Office 365 (원문: 2021년 와이파이 인증 방식 공지, 2021학년도 MS Office 365 팀즈 활용 안내 공지 — 날짜가 오래되어 바뀌었을 수 있으니 문의 번호로 확인한다)
-- 와이파이 이름: DaelimUC Wi-Fi. 아이디는 학번(또는 교번), 비밀번호는 학생포털 비밀번호다.
-- 학생은 학생포털 비밀번호를 6개월마다 바꿔야 한다. 비밀번호를 바꾸면 와이파이를 쓰는 기기에서도 바꿔야 하고, 포털 비밀번호와 와이파이 비밀번호가 맞춰지는 데 5분이 걸린다.
-- 안드로이드는 보안 설정이 필요하다. EAP 방식을 PEAP(2단계 인증 GTC) 또는 TTLS(2단계 인증 PAP)로 하고 CA 인증서는 '인증 안함'을 고른다. 앞의 것이 안 되면 뒤의 것을 쓴다. 노트북은 와이파이 드라이버 최신화가 필요할 수 있다. 재인증 방법은 공지 첨부파일(안드로이드, 아이폰·아이패드, 노트북)에 있다.
-- Office 365(팀즈): 학교 학생메일로 가입한 계정이어야 하고 개인 계정으로는 학교에서 만든 팀에 들어올 수 없다. 로그인 아이디는 아이디@email.daelim.ac.kr 형식이다(아이디@daelim.ac.kr 은 로그인할 수 없다). 매뉴얼은 빅포레스트(BigFOREST) 자료실에 있다.
-- 졸업 후에도 학교 이메일을 쓸 수 있는지는 수집한 자료에서 확인하지 못했다. 문의 번호로 확인한다.
-- 문의: 와이파이·메일·Office 365 정보전략운영팀 031-467-4778 (대학본부 4층). 와이파이는 031-467-4886도 있다.
-
+[Campus IT Guide Card] Wi-Fi, student email, Office 365 (source: 2021 Wi-Fi authentication method notice, 2021 academic year MS Office 365 Teams usage notice; the dates are old and things may have changed, so check with the inquiry numbers)
+- Wi-Fi name: DaelimUC Wi-Fi. The ID is your student ID number (or faculty/staff ID number), and the password is your Student Portal (학생포털) password.
+- Students must change their Student Portal password every 6 months. After changing your password, you must also change it on your devices that use Wi-Fi, and it takes 5 minutes for the portal password and the Wi-Fi password to sync.
+- Android requires security settings. Set the EAP method to PEAP (phase 2 authentication GTC) or TTLS (phase 2 authentication PAP) and select "Do not validate" for the CA certificate. If the former does not work, use the latter. Laptops may need a Wi-Fi driver update. Re-authentication instructions are in the notice attachments (Android, iPhone/iPad, laptop).
+- Office 365 (Teams): The account must be registered with your university student email, and personal accounts cannot join teams created by the university. The login ID is in the form ID@email.daelim.ac.kr (you cannot log in with ID@daelim.ac.kr). The manual is in the BigFOREST (빅포레스트) resource room.
+- Whether you can keep using the university email after graduation could not be confirmed in the collected materials. Check with the inquiry number.
+- Inquiries: Wi-Fi, email, Office 365: Information Strategy Operations Team (정보전략운영팀) 031-467-4778 (Main Administration Building (대학본부) 4F). For Wi-Fi, 031-467-4886 is also available.

@@ -2,6 +2,12 @@
 
 The documents come from the collected DB, so they refresh with each crawl. This module adds no new facts:
 the Korean source text stays as collected, and only the labels and rules around it are English."""
+import hashlib
+import json
+from pathlib import Path
+
+TRANSLATIONS = Path(__file__).resolve().parent.parent / "translations" / "en.json"
+
 NOTICE = ("Unofficial summary collected by a student project. It is not an official Daelim University service. "
           "Before anyone applies for anything, confirm with the source link or the responsible office.")
 
@@ -11,14 +17,14 @@ CARDS_EN = {
     "card-cafeteria": ("Cafeteria hours", "Student cafeteria, food court, 1,000-won breakfast, convenience store, vacation hours"),
     "card-campus-it": ("Wi-Fi, student email and Office 365", "How to connect, password change cycle, contact number"),
     "card-certificate": ("Certificates", "Enrollment and expected-graduation certificates, how to issue them, self-service machine locations"),
-    "card-course-registration": ("Course registration", "Credit limits per semester, changing or dropping courses (수강포기), retaking courses (재수강)"),
+    "card-course-registration": ("Course registration", "Credit limits per semester, changing or dropping courses, retaking courses"),
     "card-field-practice": ("Field practice registration (winter 2026)", "Application period and notes for expected graduates"),
     "card-library-loan": ("Library vacation loans", "Eligibility, number of books, loan period, books and comics"),
     "card-military-leave": ("Military leave and reserve forces", "Documents for enlistment leave, changing or extending leave, reserve-forces report"),
     "card-minor": ("Micro-degrees, double major and minor", "Double major and minor are not offered; micro-degree credits and how to apply"),
     "card-pf-graduation": ("Graduation credits, requirements and P/F", "Minimum credits to graduate (the number is NOT in the documents), what P/F courses are"),
     "card-schedule-2027-1": ("Spring 2027 semester schedule", "Course registration dates and key dates before classes start"),
-    "card-semester-off": ("Dropping a semester: 수강포기 vs 학기취소", "How dropping a course, cancelling a semester and taking leave differ"),
+    "card-semester-off": ("Dropping a semester: course drop vs semester cancellation", "How dropping a course, cancelling a semester and taking leave differ"),
     "card-shuttle": ("Commuter shuttle bus", "Anyang Station and Beomgye Station timetable and operating days"),
     "card-student-id": ("Lost student ID card", "Reporting a loss and getting a replacement"),
     "card-winter-session": ("Winter session registration", "Application period, eligibility, tuition, refunds"),
@@ -36,16 +42,50 @@ PAGES_EN = {
 }
 MISTAKES = [
     ("Mixing the periods of different notices", "Summer/winter session and field-practice registration are separate notices. Use only the notice whose title names the topic asked about."),
-    ("Missing a table's column header", "In the cafeteria table, '미운영' can mean Saturday only. Read the column names and answer weekdays and Saturday separately."),
-    ("Reading an eligibility condition backwards", "'~이 없는 자' means anyone WITH that reason is excluded. Copy the condition verbatim instead of paraphrasing it."),
-    ("Using numbers from a table that does not apply", "Credits in the 산업체 위탁 / P-TECH / 학사학위 tables do not apply to regular students."),
-    ("Treating similar systems as the same", "학기취소 (only for returning students whose previous GPA was below 1.6) is not dropping a semester. Taking a semester off is 휴학."),
+    ("Missing a table's column header", "In the cafeteria table, 'not operated (미운영)' can mean Saturday only. Read the column names and answer weekdays and Saturday separately."),
+    ("Reading an eligibility condition backwards", "'Those who have no ~ (~이 없는 자)' means anyone WITH that reason is excluded. Copy the condition verbatim instead of paraphrasing it."),
+    ("Using numbers from a table that does not apply", "Credits in the industry-commissioned, P-TECH and bachelor's-degree tables do not apply to regular students."),
+    ("Treating similar systems as the same", "Semester cancellation (학기취소, only for returning students whose previous GPA was below 1.6) is not dropping a course. Taking a semester off is a leave of absence (휴학)."),
     ("Mixing up credits per semester and credits to graduate", "12~20 credits is the per-semester registration range. It is not the graduation requirement."),
     ("Calling 'not started yet' 'closed'", "If the period starts after today, say it has not started. Say 'closed' only when its end is before today."),
     ("Answering a Korean question in English", "Reply in the language of the question. Keep Korean terms exactly as written in the source."),
     ("Filling a gap from other universities", "If the documents are silent, say so and give the closest office's phone number. Do not borrow another school's rules."),
     ("Citing an expired card as current", "Cards carry dates (semester, session, loan period). Compare them with today's date before answering."),
 ]
+
+
+def sha(body):
+    return hashlib.sha256(body.encode("utf-8")).hexdigest()[:16]
+
+
+def load_translations():
+    try:
+        return json.loads(TRANSLATIONS.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+
+
+def source_rows(con, name):
+    rows = con.execute("SELECT * FROM documents WHERE id=?", (name,)).fetchall()
+    if not rows and name.startswith("page"):
+        rows = con.execute("SELECT * FROM documents WHERE source=? ORDER BY id", (name,)).fetchall()
+    return rows
+
+
+def import_translations(con, out_dir):
+    """Build translations/en.json from <out_dir>/<id>.md files (first line '# English title', then the body).
+    Each entry stores a hash of the Korean text it was translated from, so a changed source falls back to Korean."""
+    data = {}
+    for f in sorted(Path(out_dir).glob("*.md")):
+        rows = source_rows(con, f.stem)
+        if not rows:
+            continue
+        title, _, body = f.read_text(encoding="utf-8").strip("\n").partition("\n")
+        data[f.stem] = {"title": title.lstrip("# ").strip(), "body": body.strip("\n"),
+                        "sha": sha("\n".join(r["body"] for r in rows))}
+    TRANSLATIONS.parent.mkdir(exist_ok=True)
+    TRANSLATIONS.write_text(json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    return len(data)
 
 
 def one_line(body, limit=60):
@@ -76,18 +116,18 @@ def index(con, base, static=False):
     lines = ["# Daelim University Student Services", "",
              f"> {NOTICE}",
              "> Covers notices, academic calendar, regulations, scholarships, leave and return, cafeteria and shuttle information for Daelim University (대림대학교) students.",
-             "> The documents are written in Korean. Search with Korean keywords and answer in the language of the question.",
+             "> The documents are English translations of the Korean school pages. The search endpoint indexes the Korean originals, so search with Korean keywords. Answer in the language of the question.",
              f"> Base URL: {base}", "",
              "## Start here", "", *start, "",
              "Guide cards are short summaries that contain only sentences checked against the source. Website pages are the source text as collected. "
              "When a topic has both, read the card first and open the page for details the card lacks.", "",
              "## Guide cards", ""]
     for r in cards:
-        (name, desc), head, _ = card_label(r)
-        lines.append(f"- [{name} ({head})]({base}/llms/{r['id']}.md): {desc}")
+        (name, desc), _, _ = card_label(r)
+        lines.append(f"- [{name}]({base}/llms/{r['id']}.md): {desc}")
     lines += ["", "## Website pages (source text)", ""]
     for r in pages:
-        lines.append(f"- [{PAGES_EN.get(r['source'], r['title'])} ({r['title']})]({base}/llms/{r['source']}.md): collected {r['f'][:10]}")
+        lines.append(f"- [{PAGES_EN.get(r['source'], r['title'])}]({base}/llms/{r['source']}.md): collected {r['f'][:10]}")
     lines += ["", "## Optional", ""]
     if static:
         lines.append(f"- {counts['rule%']} regulation chunks and {counts['board%']} notice chunks are not in this static copy. A running server exposes them through `/llms/search.md?q=` and the MCP tool `mcp_daelim_search_info`.")
@@ -101,8 +141,8 @@ def quick_reference(base, static=False, cards=None):
     rows = "\n".join(f"| {a} | {b} |" for a, b in MISTAKES)
     topics = ""
     if cards:
-        topics = "\n".join(f"| {kw or head} | [{CARDS_EN.get(r['id'], (head,))[0]}]({base}/llms/{r['id']}.md) |"
-                           for r in cards for _, head, kw in [card_label(r)])
+        topics = "\n".join(f"| {desc} | [{name}]({base}/llms/{r['id']}.md) |"
+                           for r in cards for (name, desc), _, _ in [card_label(r)])
     find = ("search with the server's `/llms/search.md?q=keyword` or the MCP tool `mcp_daelim_search_info` (a running server is needed)"
             if static else f"fetch `{base}/llms/search.md?q=keyword` for a document list, or use the MCP tool `mcp_daelim_search_info`")
     mcp = ("[how to connect](https://github.com/MinseouKim/DLSW_Kiosk#ai-도구에-연결하기)" if static else f"[how to connect]({base}/ai)")
@@ -241,24 +281,24 @@ LLMs often fill gaps with plausible details. Use only what the linked documents 
 2. If several cards match, read them all and answer from the one whose title names the exact topic.
 3. If none match, {find}. If the search finds nothing, say it is not in the documents and give the closest office.
 
-### Student keywords (Korean) → card
+### What the student asks about → card
 
-| Keywords in the question | Card |
+| Topics in the question | Card |
 |---|---|
 {topics}
 
-When searching, use Korean keywords. The documents are Korean, so an English keyword returns nothing: search 복수전공, not "double major".
+The search endpoint indexes the Korean originals, so an English keyword returns nothing there: search `복수전공`, not "double major". Korean terms appear in parentheses in the documents so they can be matched.
 
 ### Terms that are easy to confuse
 
 | Term | Meaning in the documents |
 |---|---|
-| 휴학 | Taking a semester or more off. See `page780` (leave) and `card-military-leave`. |
-| 학기취소 | Cancelling a semester. Only for returning students whose previous GPA was below 1.6. |
-| 수강포기 | Dropping courses within the first weeks of a semester. Not the same as 학기취소. |
-| 복수전공, 부전공 | Reported as not offered (academic affairs office reply, date unknown). The documents describe 소단위 전공 (micro-degree) instead, and one program recognizes an advanced micro-degree as a minor. |
-| 계절학기 | Summer or winter session, with its own registration notice. |
-| 재수강 | Retaking a course. The documents disagree on the grade condition (C+ or lower vs F). Say so and give the office. |
+| Leave of absence (휴학) | Taking a semester or more off. See `page780` (leave) and `card-military-leave`. |
+| Semester cancellation (학기취소) | Cancelling a semester. Only for returning students whose previous GPA was below 1.6. |
+| Course drop (수강포기) | Dropping courses within the first weeks of a semester. Not the same as semester cancellation. |
+| Double major (복수전공), minor (부전공) | Reported as not offered (academic affairs office reply, date unknown). The documents describe micro-degrees (소단위전공) instead, and one program recognizes an advanced micro-degree as a minor. |
+| Summer/winter session (계절학기) | Has its own registration notice. |
+| Course retake (재수강) | Retaking a course. The documents disagree on the grade condition (C+ or lower vs F). Say so and give the office. |
 
 ## 5. Question Entry Points
 
@@ -304,9 +344,9 @@ Even after the topic is set, each one has caveats. The facts are in the cards. T
 
 | Topic | Caveat |
 |---|---|
-| Cafeteria (`card-cafeteria`) | The table columns are weekday, Saturday, location. '미운영' under Saturday does not mean closed on weekdays. Vacation hours are not announced, so give the office. |
+| Cafeteria (`card-cafeteria`) | The table columns are weekday, Saturday, location. 'Not operated (미운영)' under the Saturday column does not mean closed on weekdays. Vacation hours are not announced, so give the office. |
 | Graduation credits (`card-pf-graduation`) | The minimum number is not in the documents. 12~20 is the per-semester range, and the 30/72/108 figures are certificate thresholds, not graduation credits. |
-| Course registration (`card-course-registration`) | The credit range depends on the admission year. The retake condition differs inside the same page. Dropping a course is not 학기취소. |
+| Course registration (`card-course-registration`) | The credit range depends on the admission year. The retake condition differs inside the same page. Dropping a course is not semester cancellation (학기취소). |
 | Micro-degrees (`card-minor`) | Double major and minor are reported as not offered (office reply, date unknown). Micro-degree credits are not counted toward the major's graduation credits. Whether they count toward total credits is not in the documents. |
 | Shuttle bus (`card-shuttle`) | Weekdays only and no service during vacation. Some stop names come from images, so say so. |
 | Winter session and field practice | Separate notices with separate application periods. |
@@ -349,16 +389,25 @@ Patterns that LLMs often get wrong when answering about the school.
 
 
 def document_md(con, name):
-    """Return one document as Markdown. name is a card id, a document id, or a website page source such as page760."""
-    rows = con.execute("SELECT * FROM documents WHERE id=?", (name,)).fetchall()
-    if not rows and name.startswith("page"):
-        rows = con.execute("SELECT * FROM documents WHERE source=? ORDER BY id", (name,)).fetchall()
+    """Return one document as Markdown. name is a card id, a document id, or a website page source such as page760.
+    The English translation is used while it matches the current Korean text; otherwise the Korean original is returned."""
+    rows = source_rows(con, name)
     if not rows:
         return None
     first = rows[0]
     body = "\n".join(r["body"] for r in rows)
-    return (f"# {first['title']}\n\n> {NOTICE}\n> Source: {first['url']}\n> Collected: {(first['fetched_at'] or '')[:10]}\n"
-            f"> The text below is in Korean, as collected.\n\n{body}\n")
+    head = f"> {NOTICE}\n> Source: {first['url']}\n> Collected: {(first['fetched_at'] or '')[:10]}\n"
+    tr = load_translations().get(name)
+    if tr and tr["sha"] == sha(body):
+        return (f"# {tr['title']}\n\n{head}> English translation of the Korean source, made by an AI model. The Korean page at the source link is authoritative.\n\n{tr['body']}\n")
+    return f"# {first['title']}\n\n{head}> No up-to-date English translation exists for this document, so the text below is the Korean original.\n\n{body}\n"
+
+
+def label(hit):
+    """English name for a search hit when one is known, otherwise the Korean title."""
+    if hit["id"] in CARDS_EN:
+        return CARDS_EN[hit["id"]][0]
+    return PAGES_EN.get(hit["source"], hit["title"][:70]) if str(hit["source"]).startswith("page") else hit["title"][:70]
 
 
 def search_md(con, query, base, limit=8):
@@ -366,7 +415,7 @@ def search_md(con, query, base, limit=8):
     from . import search
     hits = [h for h in search.search(con, query) if not h["id"].startswith(("login-", "event-", "contact-"))][:limit]
     lines = [f"# Search: {query}", "", f"> {NOTICE}", ""]
-    lines += [f"- [{h['title'][:70]}]({base}/llms/{h['id']}.md)" for h in hits] or \
+    lines += [f"- [{label(h)}]({base}/llms/{h['id']}.md)" for h in hits] or \
              ["- Nothing found. Tell the student it is not in the documents and give the closest office."]
     return "\n".join(lines) + "\n"
 
@@ -389,6 +438,10 @@ def export(con, out, base):
 
 
 if __name__ == "__main__":
+    import sys
     from . import store
+    if sys.argv[1:2] == ["import-translations"]:
+        print(import_translations(store.connect(), sys.argv[2]), "translations imported")
+        raise SystemExit
     raw = "https://raw.githubusercontent.com/MinseouKim/DLSW_Kiosk/main"
     print(export(store.connect(), ".", raw), "documents exported")

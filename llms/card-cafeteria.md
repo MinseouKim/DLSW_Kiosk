@@ -1,17 +1,16 @@
-# 식당 운영시간 안내 카드: 학식·방학·푸드코트·천원의 아침밥·편의점·전산관 식당
+# Cafeteria Hours Guide Card: Student Cafeteria, Vacation, Food Court, 1,000-won Breakfast, Convenience Store, Jeonsan Hall Cafeteria
 
 > Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
 > Source: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=1450
 > Collected: 2026-12-17
-> The text below is in Korean, as collected.
+> English translation of the Korean source, made by an AI model. The Korean page at the source link is authoritative.
 
-[식당 안내 카드] 학기 중 운영 시간 (원문: 대학 홈페이지 식당 이용안내 표. 표의 열은 평일(월~금) | 토요일 | 위치·비고 순서다)
-- 천원의 아침밥: 평일 월~목 08:00~09:30, 금요일·토요일은 운영하지 않는다. 학생회관 1층 오늘의 메뉴 코너 전용.
-- 오늘의 메뉴 코너(중식): 평일 11:00~14:00, 토요일 11:00~14:00 (토요일은 위탁운영 협의). 학생회관 1층.
-- 학생회관 푸드코트(1~4번 코너): 평일 10:00~19:00 운영, 토요일은 운영하지 않는다. 학생회관 1층. '미운영'은 토요일 칸이므로 평일에는 운영한다.
-- 편의점 CU(학생회관 1층): 유인 08:00~17:00, 무인 17:00~다음날 08:00. 원문에는 24시간 무인 운영으로 적혀 있고 연중무휴다. 17:00~08:00는 무인이다.
-- 전산관 4층 대학식당(1~2번 코너): 평일 10:00~19:00, 토요일 10:00~15:00.
-- 위 시간은 학기 중 표이다. 방학 중 운영 시간은 아직 공지가 나오지 않았다. 담당 부서에 문의하면 알 수 있다. 운영시간은 사정에 따라 바뀔 수 있다.
-- 주문: 모바일 앱 야미(Yammi)로 주문·결제하고 QR코드를 배식구 리더기에 스캔하거나, 현장 무인 키오스크에서 코너·메뉴를 골라 카드 결제한 뒤 호출 모니터를 보고 수령한다.
-- 문의: 방학 중 운영 시간은 시설안전팀 031-467-4734 (홍지관 2층)에 물어본다 (이 번호는 학생이 알려 준 번호이고, 학교 연락처 표에는 연구실안전환경관리 담당으로 나온다). 학생 식당(아워홈) 관련은 031-467-4699 (학생회관 3층).
-
+[Cafeteria Guide Card] Hours during the semester (source: cafeteria guide table on the university website. The table columns are in the order Weekdays (Mon~Fri) | Saturday | Location and notes)
+- 1,000-won Breakfast (천원의 아침밥): Weekdays Mon~Thu 08:00~09:30, not operated (미운영) on Fri and Sat. Exclusively at the Today's Menu corner, Student Union Building (학생회관) 1F.
+- Today's Menu corner (lunch): Weekdays 11:00~14:00, Saturday 11:00~14:00 (Saturday: consignment operation under discussion). Student Union Building 1F.
+- Student Union Building food court (corners 1~4): Open weekdays 10:00~19:00, not operated on Saturday. Student Union Building 1F. "Not operated" applies to the Saturday column, so it is open on weekdays.
+- CU convenience store (Student Union Building 1F): Staffed 08:00~17:00, unstaffed 17:00~08:00 the next day. The source states 24-hour unstaffed operation, open year-round. 17:00~08:00 is unstaffed.
+- Jeonsan Hall (전산관) 4F cafeteria (corners 1~2): Weekdays 10:00~19:00, Saturday 10:00~15:00.
+- The hours above are the in-semester table. Vacation operating hours have not been announced yet. You can find out by asking the responsible department. Operating hours may change depending on circumstances.
+- Ordering: Order and pay on the mobile app Yammi (야미) and scan the QR code at the reader at the serving counter, or choose a corner and menu at the on-site unstaffed kiosk, pay by card, and pick up your food after checking the call monitor.
+- Inquiries: Ask the Facilities Safety Team (시설안전팀) 031-467-4734 (Hongji Hall (홍지관) 2F) about vacation operating hours (this number was given by a student, and the university contact table lists it as the laboratory safety and environment management contact). For the student cafeteria (Ourhome (아워홈)): 031-467-4699 (Student Union Building 3F).
