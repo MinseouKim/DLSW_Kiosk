@@ -1,8 +1,9 @@
 # 증명서 발급 안내 카드: 졸업예정증명서·재학증명서 발급 방법과 무인증명발급기 위치
 
-> 학생 프로젝트가 수집한 비공식 정리이며 학교 공식 서비스가 아닙니다. 신청 전에는 각 문서의 출처 링크나 담당 부서로 확인하세요.
-> 출처: https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=900&SITE_NO=2&BOARD_SEQ=8&BBS_SEQ=126273
-> 수집일: 2026-12-17
+> Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
+> Source: https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=900&SITE_NO=2&BOARD_SEQ=8&BBS_SEQ=126273
+> Collected: 2026-12-17
+> The text below is in Korean, as collected.
 
 [증명서 발급 안내 카드] 졸업예정·재학·성적·휴학 증명서 (원문: 무인증명발급기 위치 안내 공지, 학사 규정 제57·58조, 대학 홈페이지 메뉴)
 - 어디서 뽑나: 학교 안의 무인증명발급기(자동증명발급기)에서 바로 뽑을 수 있다. 재학증명서, 성적증명서, 휴학증명서, 졸업(예정)증명서, 학적부가 가능하다.

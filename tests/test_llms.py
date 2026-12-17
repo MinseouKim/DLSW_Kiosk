@@ -17,7 +17,8 @@ def seeded(tmp_path):
 def test_index_lists_every_card_with_absolute_links(tmp_path):
     con = seeded(tmp_path)
     text = llms.index(con, "https://example.test")
-    assert text.startswith("# 대림대학교 학생서비스 안내") and "비공식" in text
+    assert text.startswith("# Daelim University Student Services") and "Unofficial" in text
+    assert "## Guide cards" in text and "## Optional" in text
     for card in card_documents():
         assert f"(https://example.test/llms/{card.id}.md)" in text
     assert "(https://example.test/llms/page760.md)" in text
@@ -27,15 +28,22 @@ def test_index_lists_every_card_with_absolute_links(tmp_path):
 def test_document_md_joins_page_chunks_and_unknown_is_none(tmp_path):
     con = seeded(tmp_path)
     page = llms.document_md(con, "page760")
-    assert "수강신청 방법 A" in page and "수강포기 방법 B" in page and "수집일: 2026-12-17" in page
-    assert "출처: https://www.daelim.ac.kr/x" in page
+    assert "수강신청 방법 A" in page and "수강포기 방법 B" in page and "Collected: 2026-12-17" in page
+    assert "Source: https://www.daelim.ac.kr/x" in page
     assert llms.document_md(con, "card-minor").startswith("# 소단위전공")
     assert llms.document_md(con, "없는문서") is None
 
 
-def test_quick_reference_has_rules_mistakes_and_no_personal_data():
-    text = llms.quick_reference("https://example.test")
-    assert "## 자주 하는 실수" in text and "표의 열 이름" in text and "https://example.test/llms.txt" in text
+def test_quick_reference_follows_the_benchmark_structure_in_english(tmp_path):
+    con = seeded(tmp_path)
+    cards = con.execute("SELECT id,title,body FROM documents WHERE source='card' ORDER BY id").fetchall()
+    text = llms.quick_reference("https://example.test", cards=cards)
+    for heading in ("## AI Workflow", "### Decision defaults", "## 1. Answer Flow Model", "## 2. Critical", "## 3. Document Selection",
+                    "## 4. Topic Selection", "## 5. Question Entry Points", "## 6. Topic Pitfalls", "## 7. Post-processing Patterns",
+                    "## 8. Common Mistakes", "## 9. Reference Routing"):
+        assert heading in text, heading
+    assert "https://example.test/llms.txt" in text and "(https://example.test/llms/card-minor.md)" in text
+    assert "Never ask for a student ID" in text or "Never ask for a student ID, name or password" in text
     assert "학번을 입력" not in text
 
 
@@ -56,7 +64,7 @@ def test_search_md_lists_readable_links(tmp_path):
     con = seeded(tmp_path)
     text = llms.search_md(con, "복수전공", "https://example.test")
     assert "(https://example.test/llms/card-minor.md)" in text
-    assert "찾지 못했어요" in llms.search_md(con, "서울대", "https://example.test")
+    assert "Nothing found" in llms.search_md(con, "서울대", "https://example.test")
 
 
 def test_export_writes_static_files_without_server_only_links(tmp_path):

@@ -1,8 +1,9 @@
 # 통학버스 안내 카드: 안양역 범계역 통학버스 시간표와 운행 요일
 
-> 학생 프로젝트가 수집한 비공식 정리이며 학교 공식 서비스가 아닙니다. 신청 전에는 각 문서의 출처 링크나 담당 부서로 확인하세요.
-> 출처: https://coss.daelim.ac.kr/fae/cms/FrCon/index.do?MENU_ID=320
-> 수집일: 2026-12-17
+> Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
+> Source: https://coss.daelim.ac.kr/fae/cms/FrCon/index.do?MENU_ID=320
+> Collected: 2026-12-17
+> The text below is in Korean, as collected.
 
 [통학버스 안내 카드] 안양역·범계역 (원문: 미래자동차 사업단 사이트 찾아오시는길 > 통학버스)
 - 운행 요일: 월요일부터 금요일. 주말, 공휴일, 방학 기간에는 운행하지 않는다. 무료.

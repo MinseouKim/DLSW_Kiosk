@@ -1,8 +1,9 @@
 # 와이파이·학생메일(이메일 주소)·Office 365 안내 카드: 접속 방법, 비밀번호 변경 주기, 문의 번호
 
-> 학생 프로젝트가 수집한 비공식 정리이며 학교 공식 서비스가 아닙니다. 신청 전에는 각 문서의 출처 링크나 담당 부서로 확인하세요.
-> 출처: https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=30&SITE_NO=2&BOARD_SEQ=1&BBS_SEQ=126546
-> 수집일: 2026-12-17
+> Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
+> Source: https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=30&SITE_NO=2&BOARD_SEQ=1&BBS_SEQ=126546
+> Collected: 2026-12-17
+> The text below is in Korean, as collected.
 
 [학교 전산 안내 카드] 와이파이·학생메일·Office 365 (원문: 2021년 와이파이 인증 방식 공지, 2021학년도 MS Office 365 팀즈 활용 안내 공지 — 날짜가 오래되어 바뀌었을 수 있으니 문의 번호로 확인한다)
 - 와이파이 이름: DaelimUC Wi-Fi. 아이디는 학번(또는 교번), 비밀번호는 학생포털 비밀번호다.

@@ -1,8 +1,9 @@
 # 수강 안내(수강신청·변경·포기·재수강)
 
-> 학생 프로젝트가 수집한 비공식 정리이며 학교 공식 서비스가 아닙니다. 신청 전에는 각 문서의 출처 링크나 담당 부서로 확인하세요.
-> 출처: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=760
-> 수집일: 2026-12-17
+> Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
+> Source: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=760
+> Collected: 2026-12-17
+> The text below is in Korean, as collected.
 
 수강
 학사규정

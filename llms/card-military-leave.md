@@ -1,8 +1,9 @@
 # 군휴학·예비군 안내 카드: 입대 휴학 서류, 휴학 변경·연장, 예비군 신고
 
-> 학생 프로젝트가 수집한 비공식 정리이며 학교 공식 서비스가 아닙니다. 신청 전에는 각 문서의 출처 링크나 담당 부서로 확인하세요.
-> 출처: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=780
-> 수집일: 2026-12-17
+> Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
+> Source: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=780
+> Collected: 2026-12-17
+> The text below is in Korean, as collected.
 
 [군휴학 안내 카드] 입대 휴학 (원문: 학적관리 > 휴학 안내 페이지)
 - 휴학 기간: 입영일부터 전역일까지. 복무 기간을 고려해 정한다.

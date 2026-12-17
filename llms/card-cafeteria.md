@@ -1,8 +1,9 @@
 # 식당 운영시간 안내 카드: 학식·방학·푸드코트·천원의 아침밥·편의점·전산관 식당
 
-> 학생 프로젝트가 수집한 비공식 정리이며 학교 공식 서비스가 아닙니다. 신청 전에는 각 문서의 출처 링크나 담당 부서로 확인하세요.
-> 출처: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=1450
-> 수집일: 2026-12-17
+> Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
+> Source: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=1450
+> Collected: 2026-12-17
+> The text below is in Korean, as collected.
 
 [식당 안내 카드] 학기 중 운영 시간 (원문: 대학 홈페이지 식당 이용안내 표. 표의 열은 평일(월~금) | 토요일 | 위치·비고 순서다)
 - 천원의 아침밥: 평일 월~목 08:00~09:30, 금요일·토요일은 운영하지 않는다. 학생회관 1층 오늘의 메뉴 코너 전용.
