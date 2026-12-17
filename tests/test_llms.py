@@ -57,3 +57,15 @@ def test_search_md_lists_readable_links(tmp_path):
     text = llms.search_md(con, "복수전공", "https://example.test")
     assert "(https://example.test/llms/card-minor.md)" in text
     assert "찾지 못했어요" in llms.search_md(con, "서울대", "https://example.test")
+
+
+def test_export_writes_static_files_without_server_only_links(tmp_path):
+    con = seeded(tmp_path)
+    out = tmp_path / "out"
+    n = llms.export(con, out, "https://raw.example.test/main")
+    assert n >= 1 and (out / "llms.txt").exists() and (out / "llms" / "card-minor.md").exists()
+    index = (out / "llms.txt").read_text(encoding="utf-8")
+    quick = (out / "llms" / "quick-reference.md").read_text(encoding="utf-8")
+    assert "(https://raw.example.test/main/llms/card-minor.md)" in index
+    for text in (index, quick):
+        assert "/ai)" not in text and "search.md?q=휴학" not in text
