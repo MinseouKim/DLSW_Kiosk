@@ -1,0 +1,54 @@
+{
+  "skills": {
+    "flow-build": {
+      "commit": "98294f442e0fff031c0283ec001f111ef2868fca",
+      "computedHash": "03747350858268c89366c7e9dbb0764aa3b37ab28d9d198d37e63bf6291a02b0",
+      "skillPath": "skills/flow-build/SKILL.md",
+      "source": "soimadeone/flow-skills",
+      "sourceType": "github"
+    },
+    "flow-diagram": {
+      "commit": "98294f442e0fff031c0283ec001f111ef2868fca",
+      "computedHash": "f1ea26dac211f9bd3597cb959d1a5354bf8172467b2e15c694f3d1faa5c1bca1",
+      "skillPath": "skills/flow-diagram/SKILL.md",
+      "source": "soimadeone/flow-skills",
+      "sourceType": "github"
+    },
+    "flow-plan": {
+      "commit": "98294f442e0fff031c0283ec001f111ef2868fca",
+      "computedHash": "aac2c1e4884de2c44bcf3619c4f6cb5fdb7afc6f3cddc94210a725fcf5877c85",
+      "skillPath": "skills/flow-plan/SKILL.md",
+      "source": "soimadeone/flow-skills",
+      "sourceType": "github"
+    },
+    "flow-refine": {
+      "commit": "98294f442e0fff031c0283ec001f111ef2868fca",
+      "computedHash": "3c806e01875e794858669836282612f946fd55e883c97156110c33010f609e2d",
+      "skillPath": "skills/flow-refine/SKILL.md",
+      "source": "soimadeone/flow-skills",
+      "sourceType": "github"
+    },
+    "flow-research": {
+      "commit": "98294f442e0fff031c0283ec001f111ef2868fca",
+      "computedHash": "e46d352d52c24218a4618f1ff6c9de84b80de606a0e20ed6fa7feb74d246ca87",
+      "skillPath": "skills/flow-research/SKILL.md",
+      "source": "soimadeone/flow-skills",
+      "sourceType": "github"
+    },
+    "flow-review": {
+      "commit": "98294f442e0fff031c0283ec001f111ef2868fca",
+      "computedHash": "598e2be457823c8397d40b7193b102269f1ea7775b8daab6a29e2fd4ec042469",
+      "skillPath": "skills/flow-review/SKILL.md",
+      "source": "soimadeone/flow-skills",
+      "sourceType": "github"
+    },
+    "flow-spec": {
+      "commit": "98294f442e0fff031c0283ec001f111ef2868fca",
+      "computedHash": "dc6080940b224f3c665be625748a6c35569ec5747f7894686d38ac70ee537368",
+      "skillPath": "skills/flow-spec/SKILL.md",
+      "source": "soimadeone/flow-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
