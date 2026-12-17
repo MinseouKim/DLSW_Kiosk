@@ -1,8 +1,9 @@
 # 학생증 분실 재발급 안내 카드: 학생증 잃어버렸을 때 신고와 재교부
 
-> 학생 프로젝트가 수집한 비공식 정리이며 학교 공식 서비스가 아닙니다. 신청 전에는 각 문서의 출처 링크나 담당 부서로 확인하세요.
-> 출처: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=2840
-> 수집일: 2026-12-17
+> Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
+> Source: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=2840
+> Collected: 2026-12-17
+> The text below is in Korean, as collected.
 
 [학생증 안내 카드] 분실·재발급 (원문: 학사 규정 제64조, 제61조)
 - 학생증을 잃어버리면 지체 없이 학생복지팀에 신고하고, 분실사유서를 붙여 재교부 절차를 밟는다. (제64조)

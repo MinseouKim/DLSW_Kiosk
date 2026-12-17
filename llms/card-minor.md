@@ -1,8 +1,9 @@
 # 소단위전공·복수전공·부전공 안내 카드: 마이크로디그리 학점, 신청 방법
 
-> 학생 프로젝트가 수집한 비공식 정리이며 학교 공식 서비스가 아닙니다. 신청 전에는 각 문서의 출처 링크나 담당 부서로 확인하세요.
-> 출처: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=5300
-> 수집일: 2026-12-17
+> Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
+> Source: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=5300
+> Collected: 2026-12-17
+> The text below is in Korean, as collected.
 
 [학사 안내 카드] 복수전공·부전공·소단위 전공 (원문: 대학 홈페이지 학과형 소단위전공 MENU_ID=5300, 사업형 MENU_ID=5310, 교무·인사팀 Q&A 답변 — 답변 날짜는 확인하지 못했고 홈페이지 페이지에는 없는 내용이다)
 - 복수전공과 부전공 제도는 운영하지 않는다고 안내받았다. 일부 학과와 사업단이 소단위 전공(마이크로디그리)을 운영한다. (교무·인사팀 답변) 다만 첨단산업인재양성부트캠프사업(반도체학과)은 고급 마이크로디그리를 이수하면 부전공으로 인정한다고 홈페이지에 적혀 있다.

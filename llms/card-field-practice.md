@@ -1,8 +1,9 @@
 # 현장실습 수강신청 안내 카드: 2026학년도 겨울학기 신청 기간과 졸업 대상자 주의
 
-> 학생 프로젝트가 수집한 비공식 정리이며 학교 공식 서비스가 아닙니다. 신청 전에는 각 문서의 출처 링크나 담당 부서로 확인하세요.
-> 출처: https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=900&SITE_NO=2&BOARD_SEQ=8&BBS_SEQ=126342
-> 수집일: 2026-12-17
+> Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
+> Source: https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=900&SITE_NO=2&BOARD_SEQ=8&BBS_SEQ=126342
+> Collected: 2026-12-17
+> The text below is in Korean, as collected.
 
 [현장실습 안내 카드] 2026학년도 겨울학기 현장실습 (원문: 2026학년도 겨울학기 및 현장실습 수강신청 및 성적열람 안내 공지)
 - 수강신청: 2026-11-23(월) 10:00 ~ 11-27(금) 17:00, 학생 본인이 온라인으로 직접 신청한다.

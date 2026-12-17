@@ -20,7 +20,7 @@ AI 도구가 대림대학교 안내를 더 잘 이해하도록 3가지를 제공
 <td width="33%" valign="top">
 
 ### ⭐ LLM Quick Reference
-AI에게 답하는 규칙과 자주 하는 실수를 한 번에 전달하는 페이지예요.
+AI에게 답하는 규칙과 자주 하는 실수를 한 번에 전달하는 영어 페이지예요.
 
 [바로 가기](llms/quick-reference.md)
 

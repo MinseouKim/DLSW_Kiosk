@@ -1,8 +1,9 @@
 # 졸업학점·졸업 요건·P/F 안내 카드: 졸업 최저 이수학점(숫자는 자료에 없음), P/F 과목이 뭔지
 
-> 학생 프로젝트가 수집한 비공식 정리이며 학교 공식 서비스가 아닙니다. 신청 전에는 각 문서의 출처 링크나 담당 부서로 확인하세요.
-> 출처: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=2840
-> 수집일: 2026-12-17
+> Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
+> Source: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=2840
+> Collected: 2026-12-17
+> The text below is in Korean, as collected.
 
 [학사 안내 카드] P/F 교과와 졸업학점 (원문: 학칙 제34조, 제48조, 학사 규정 제33조의2, 제51조)
 - 교과는 교양교과, 전공교과, P/F교과로 나뉜다. (학칙 제34조 ①)

@@ -48,7 +48,9 @@ def llms_txt(request: Request):
 
 @app.get("/llms/quick-reference.md")
 def llms_quick_reference(request: Request):
-    return PlainTextResponse(llms.quick_reference(base_of(request)), media_type="text/markdown; charset=utf-8")
+    con = store.connect()
+    cards = con.execute("SELECT id,title,body FROM documents WHERE source='card' ORDER BY id").fetchall()
+    return PlainTextResponse(llms.quick_reference(base_of(request), cards=cards), media_type="text/markdown; charset=utf-8")
 
 
 @app.get("/llms/search.md")
