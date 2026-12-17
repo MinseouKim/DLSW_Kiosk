@@ -1,16 +1,15 @@
-# 소단위전공·복수전공·부전공 안내 카드: 마이크로디그리 학점, 신청 방법
+# Micro-degree (소단위전공), Double Major (복수전공), and Minor (부전공) Guide Card: Micro-degree Credits and How to Apply
 
 > Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
 > Source: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=5300
 > Collected: 2026-12-17
-> The text below is in Korean, as collected.
+> English translation of the Korean source, made by an AI model. The Korean page at the source link is authoritative.
 
-[학사 안내 카드] 복수전공·부전공·소단위 전공 (원문: 대학 홈페이지 학과형 소단위전공 MENU_ID=5300, 사업형 MENU_ID=5310, 교무·인사팀 Q&A 답변 — 답변 날짜는 확인하지 못했고 홈페이지 페이지에는 없는 내용이다)
-- 복수전공과 부전공 제도는 운영하지 않는다고 안내받았다. 일부 학과와 사업단이 소단위 전공(마이크로디그리)을 운영한다. (교무·인사팀 답변) 다만 첨단산업인재양성부트캠프사업(반도체학과)은 고급 마이크로디그리를 이수하면 부전공으로 인정한다고 홈페이지에 적혀 있다.
-- 소단위 전공은 소속 전공 외의 다른 분야 교과를 듣는 제도다. 이수에 필요한 최소 학점은 6학점 이상 12학점 이하이고, 전공 졸업학점에는 포함되지 않는다. 졸업학점을 셀 때 주의한다.
-- 신청: 전공별 신청서를 내서 수강 학과(전공)의 사전 승인을 받아야 한다. 소속 학과에 따라 수강이 제한될 수 있다.
-- 학과형: 23개 전공 (파티쉐 마스터, 자율주행 자동차, 디지털유아교육, 회계, BIM 모델러, 영상제작, 토목설계, 토목시공, 안전진단 및 유지관리, 기업행정, 산업보건, 음성관리과정, 웹개발, 소방설비시공, 의료기기 인허가, 발달장애인지원, 전력 변환, 공장자동화 장비운영, 사운드엔지니어, 실내건축적산, 실내영상컨텐츠, 인테리어코디네이션, 청년창업). 전공마다 관리 학과와 과목·최소이수학점(예: 회계 9학점)이 다르다.
-- 반도체 관련 두 사업(신산업특화선도전문대학사업, 첨단산업인재양성부트캠프사업)은 반도체학과 외 모든 학과 재학생이 참여할 수 있다.
-- 사업형: 3개 전공. 혁신융합대학사업(미래자동차공학부) 031-467-4640~2, 신산업특화선도전문대학사업(반도체학과) 031-467-4457, 첨단산업인재양성부트캠프사업(반도체학과) 031-467-4891.
-- 문의: 소단위 전공의 학점·졸업학점 계산은 교육행정팀 031-467-4714 (대학본부 1층).
-
+[Academic Guide Card] Double major (복수전공), minor (부전공), and micro-degree (소단위전공) (Source: university website department-type micro-degree MENU_ID=5300, project-type MENU_ID=5310, Academic Affairs Office (교무·인사팀) Q&A reply. The reply date could not be confirmed, and the content is not on the website pages)
+- We were told that the double major (복수전공) and minor (부전공) systems are not operated. Some departments and project groups operate micro-degrees (소단위전공). (Academic Affairs Office (교무·인사팀) reply) However, the website states that the Advanced Industry Talent Training Boot Camp Project (첨단산업인재양성부트캠프사업) (Semiconductor Department (반도체학과)) recognizes completion of an advanced micro-degree as a minor (부전공).
+- A micro-degree is a system for taking courses in a field other than your own major. The minimum credits required for completion are at least 6 credits and at most 12 credits, and they are not included in the major graduation credits. Be careful when counting graduation credits.
+- Application: Submit the application form for each major and obtain prior approval from the department (major) offering the course. Enrollment may be restricted depending on your home department.
+- Department type: 23 majors (Patissier Master, Autonomous Vehicle, Digital Early Childhood Education, Accounting, BIM Modeler, Video Production, Civil Engineering Design, Civil Engineering Construction, Safety Inspection and Maintenance, Business Administration, Occupational Health, Voice Management Course, Web Development, Fire Protection Facility Construction, Medical Device Licensing, Developmental Disability Support, Power Conversion, Factory Automation Equipment Operation, Sound Engineer, Interior Architecture Estimating, Interior Video Content, Interior Coordination, Youth Entrepreneurship). The managing department, courses, and minimum credits (e.g., Accounting 9 credits) differ for each major.
+- Students from all departments other than the Semiconductor Department (반도체학과) can participate in the two semiconductor-related projects (New Industry Specialization Leading College Project (신산업특화선도전문대학사업), Advanced Industry Talent Training Boot Camp Project (첨단산업인재양성부트캠프사업)).
+- Project type: 3 majors. Innovation Convergence University Project (혁신융합대학사업) (Future Automotive Engineering Division (미래자동차공학부)) 031-467-4640~2, New Industry Specialization Leading College Project (신산업특화선도전문대학사업) (Semiconductor Department (반도체학과)) 031-467-4457, Advanced Industry Talent Training Boot Camp Project (첨단산업인재양성부트캠프사업) (Semiconductor Department (반도체학과)) 031-467-4891.
+- Inquiries: For micro-degree credits and graduation credit calculation, contact the Educational Administration Team (교육행정팀) 031-467-4714 (Main Building 1st floor).

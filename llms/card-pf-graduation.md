@@ -1,19 +1,18 @@
-# 졸업학점·졸업 요건·P/F 안내 카드: 졸업 최저 이수학점(숫자는 자료에 없음), P/F 과목이 뭔지
+# Graduation Credits, Graduation Requirements, and P/F Guide Card: Minimum Credits for Graduation (Number Not in the Materials), What a P/F Course Is
 
 > Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
 > Source: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=2840
 > Collected: 2026-12-17
-> The text below is in Korean, as collected.
+> English translation of the Korean source, made by an AI model. The Korean page at the source link is authoritative.
 
-[학사 안내 카드] P/F 교과와 졸업학점 (원문: 학칙 제34조, 제48조, 학사 규정 제33조의2, 제51조)
-- 교과는 교양교과, 전공교과, P/F교과로 나뉜다. (학칙 제34조 ①)
-- P/F 과목은 점수 등급(A~F) 대신 절대평가로 성적을 매긴다. (학사 규정 제33조의2 ① 1호)
-- P/F 성적은 Pass/Fail 로 평가하고 평점에는 반영하지 않으며 P(Pass), N(Non-Pass)로 표기한다. 성적증명서에는 N 을 표기하지 않는다. (학사 규정 제35조 ③) 졸업학점에는 포함된다. (2026학년도 2학기 수강신청 안내)
-- P/F 과목은 재학 중 총 6학점 이내만 인정된다. 군 학점인정, 어학, 봉사, BeACE 직업세계와 자기계발, 창업실습, 사업단 P/F 가 여기에 든다. (학사 규정 제16조 ⑪, 수강신청 안내) 수업연한 초과자는 비교과 P/F 과목을 수강할 수 없다.
-- 졸업하려면 필수 과목(P/F 교과목 제외)을 포함해 졸업 최저 이수학점 이상을 이수하고 졸업사정회를 거쳐야 한다. 졸업 최저 이수학점은 교육과정 운영지침에 따르며, 그 지침 원문은 수집한 자료에 없다. (학사 규정 제51조 ②)
-- 수업연한은 2년제 4학기 이상, 3년제 6학기 이상이다. (제51조 ①)
-- 학기당 수강신청 학점(2021학번부터 12~20학점)은 한 학기에 신청하는 범위이고 졸업학점이 아니다.
-- 학과별 졸업 최저 이수학점의 숫자는 수집한 자료에서 확인하지 못했다. 학과 사무실이나 교육행정팀에 문의한다. 산업체 위탁과정 표의 학점은 일반 학과 학생에게 해당하지 않는다.
-- 참고: 학년 수료증은 1학년 30학점, 2학년 72학점, 3학년 108학점을 이수하면 받을 수 있다. 졸업학점이 아니다. (학칙 제48조 ④)
-- 문의: 수강·성적 교육행정팀 031-467-4714 (대학본부 1층).
-
+[Academic Guide Card] P/F Courses and Graduation Credits (Source: Academic Regulations Article 34, Article 48, Academic Rules Article 33-2, Article 51)
+- Courses are divided into general education courses, major courses, and P/F courses. (Academic Regulations Article 34 ①)
+- P/F courses are graded by absolute evaluation instead of score grades (A~F). (Academic Rules Article 33-2 ① Item 1)
+- P/F grades are evaluated as Pass/Fail and are not reflected in the grade point average, and are marked as P (Pass) or N (Non-Pass). N is not marked on the transcript. (Academic Rules Article 35 ③) They are included in graduation credits. (2026 academic year 2nd semester course registration guide)
+- P/F courses are recognized for up to 6 credits in total during enrollment. These include military credit recognition, language, volunteer work, BeACE career world and self-development, entrepreneurship practice, and project group P/F. (Academic Rules Article 16 ⑪, course registration guide) Students who have exceeded the standard period of study cannot take extracurricular P/F courses.
+- To graduate, you must complete at least the minimum graduation credits, including required courses (excluding P/F courses), and pass the graduation review committee. The minimum graduation credits follow the curriculum operation guidelines, and the original text of those guidelines is not in the collected materials. (Academic Rules Article 51 ②)
+- The standard period of study is at least 4 semesters for a 2-year program and at least 6 semesters for a 3-year program. (Article 51 ①)
+- The course registration credits per semester (12~20 credits from the 2021 student ID cohort) are the range you can register for in one semester and are not graduation credits.
+- The number of minimum graduation credits for each department could not be confirmed in the collected materials. Ask the department office or the Educational Administration Team (교육행정팀). The credits in the industry-commissioned course table do not apply to students in regular departments.
+- Note: A grade-level completion certificate can be received by completing 30 credits for year 1, 72 credits for year 2, and 108 credits for year 3. These are not graduation credits. (Academic Regulations Article 48 ④)
+- Inquiries: For course registration and grades, contact the Educational Administration Team (교육행정팀) 031-467-4714 (Main Building 1st floor).

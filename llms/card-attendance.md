@@ -1,21 +1,20 @@
-# 출결·결석 안내 카드: 결석 몇 번까지, 지각, 출석인정
+# Attendance and Absence Guide Card: How Many Absences Are Allowed, Tardiness, Excused Attendance
 
 > Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
 > Source: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=2840
 > Collected: 2026-12-17
-> The text below is in Korean, as collected.
+> English translation of the Korean source, made by an AI model. The Korean page at the source link is authoritative.
 
-[출결 안내 카드] 결석·지각·출석인정 (원문: 학사 규정 제39조, 제29조)
-- 결석 한도: 한 과목 총수업 시간의 4분의 1을 넘게 결석하면 시험을 볼 수 없고 그 과목은 F 학점이 된다. (학사 규정 제39조 ①)
-- 지각: 지각 3회는 결석 1시간으로 센다. (제39조 ②)
-- 출석을 인정받을 수 있는 사유는 학사 규정 제29조 ①항에 적힌 것뿐이다. 이 사유에 해당하지 않으면 출석인정을 받을 수 없다. (제29조 ②)
-  · 1~3호 국가가 맡긴 의무·행사 참여, 총장이 승인한 학내외 행사·시험 참가, 학교 업무 수행 (학기당 7일 이내):
-    증빙서류를 학생복지팀에 내서 출석 인정서를 받고, 그것을 담당교수에게 낸다.
-  · 4~8호는 증빙서류를 학생이 직접 담당교수에게 낸다.
-    4 징병검사(병역판정신체검사 출석 확인서), 5 예비군·민방위 훈련(훈련 참석 확인서),
-    6 조부모·부모·배우자·자녀의 사망(당일부터 7일, 사망진단서와 가족관계 확인서),
-    7 본인 결혼(예식 전일부터 7일, 혼인 사실 증명 서류), 7-1 본인 출산(20일), 7-2 배우자 출산(5일),
-    8 질병 또는 사고로 인한 치료(치료 기간, 진단서 또는 입·퇴원 확인서).
-  · 9호 졸업학기 재학생의 취업: '취업학생 출석 인정 지침'에 따라 해당 부서에서 처리한다.
-- 문의: 교육행정팀 수업·전자출결 031-467-4712 (대학본부 1층). 출석인정서는 학생복지팀.
-
+[Attendance Guide Card] Absence, tardiness, excused attendance (source: Academic Regulations (학사 규정) Articles 39 and 29)
+- Absence limit: If you are absent for more than one quarter of the total class hours of a course, you cannot take the exam and that course receives an F grade. (Academic Regulations Article 39 ①)
+- Tardiness: 3 tardies count as 1 hour of absence. (Article 39 ②)
+- Excused attendance is allowed only for the reasons listed in Article 29 ① of the Academic Regulations. If your reason is not among them, you cannot receive excused attendance. (Article 29 ②)
+  · Items 1~3 participation in duties or events assigned by the state, participation in on-campus or off-campus events or exams approved by the President, performing university duties (within 7 days per semester):
+    Submit supporting documents to the Student Welfare Team (학생복지팀) to receive an attendance certificate, then submit it to the instructor in charge.
+  · For Items 4~8, the student submits supporting documents directly to the instructor in charge.
+    4 Conscription examination (military service physical examination attendance confirmation), 5 Reserve forces and civil defense training (training attendance confirmation),
+    6 Death of a grandparent, parent, spouse, or child (7 days from the day of death, death certificate and family relation certificate),
+    7 Own wedding (7 days from the day before the ceremony, document proving the marriage), 7-1 Own childbirth (20 days), 7-2 Spouse's childbirth (5 days),
+    8 Treatment due to illness or accident (treatment period, medical certificate or hospital admission/discharge confirmation).
+  · Item 9 Employment of enrolled students in their graduating semester: handled by the relevant department under the "Guidelines for Excused Attendance of Employed Students".
+- Inquiries: Educational Administration Team (교육행정팀) classes and electronic attendance 031-467-4712 (Main Administration Building (대학본부) 1F). Attendance certificates: Student Welfare Team.

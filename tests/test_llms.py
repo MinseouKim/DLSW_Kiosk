@@ -25,13 +25,27 @@ def test_index_lists_every_card_with_absolute_links(tmp_path):
     assert "(https://example.test/llms/quick-reference.md)" in text
 
 
-def test_document_md_joins_page_chunks_and_unknown_is_none(tmp_path):
+def test_document_md_falls_back_to_korean_when_the_source_changed(tmp_path):
     con = seeded(tmp_path)
     page = llms.document_md(con, "page760")
+    # the seeded body differs from the translated one, so the Korean original is returned with a notice
     assert "수강신청 방법 A" in page and "수강포기 방법 B" in page and "Collected: 2026-12-17" in page
-    assert "Source: https://www.daelim.ac.kr/x" in page
-    assert llms.document_md(con, "card-minor").startswith("# 소단위전공")
+    assert "Source: https://www.daelim.ac.kr/x" in page and "No up-to-date English translation" in page
     assert llms.document_md(con, "없는문서") is None
+
+
+def test_document_md_uses_the_english_translation_while_it_matches(tmp_path):
+    con = seeded(tmp_path)
+    card = llms.document_md(con, "card-minor")
+    assert "English translation of the Korean source" in card
+    assert card.startswith("# ") and "소단위전공·복수전공" not in card.splitlines()[0]
+    assert "micro-degree" in card.lower()
+
+
+def test_every_card_has_a_matching_translation():
+    tr = llms.load_translations()
+    for card in card_documents():
+        assert card.id in tr and tr[card.id]["sha"] == llms.sha(card.body), card.id
 
 
 def test_quick_reference_follows_the_benchmark_structure_in_english(tmp_path):
@@ -54,7 +68,7 @@ def test_routes_serve_text_and_404(monkeypatch, tmp_path):
     r = client.get("/llms.txt")
     assert r.status_code == 200 and r.headers["content-type"].startswith("text/plain") and "http://testserver/llms/card-minor.md" in r.text
     assert client.get("/llms/quick-reference.md").headers["content-type"].startswith("text/markdown")
-    assert "소단위" in client.get("/llms/card-minor.md").text
+    assert "micro-degree" in client.get("/llms/card-minor.md").text.lower()
     assert client.get("/llms/nope.md").status_code == 404
     page = client.get("/ai")
     assert page.status_code == 200 and "LLM Quick Reference" in page.text and "llms.txt" in page.text

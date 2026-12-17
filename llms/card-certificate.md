@@ -1,16 +1,15 @@
-# 증명서 발급 안내 카드: 졸업예정증명서·재학증명서 발급 방법과 무인증명발급기 위치
+# Certificate Issuance Guide Card: How to Get a Certificate of Expected Graduation or Enrollment, and Locations of Unmanned Certificate Kiosks
 
 > Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
 > Source: https://www.daelim.ac.kr/cms/FrBoardCon/BoardView.do?MENU_ID=900&SITE_NO=2&BOARD_SEQ=8&BBS_SEQ=126273
 > Collected: 2026-12-17
-> The text below is in Korean, as collected.
+> English translation of the Korean source, made by an AI model. The Korean page at the source link is authoritative.
 
-[증명서 발급 안내 카드] 졸업예정·재학·성적·휴학 증명서 (원문: 무인증명발급기 위치 안내 공지, 학사 규정 제57·58조, 대학 홈페이지 메뉴)
-- 어디서 뽑나: 학교 안의 무인증명발급기(자동증명발급기)에서 바로 뽑을 수 있다. 재학증명서, 성적증명서, 휴학증명서, 졸업(예정)증명서, 학적부가 가능하다.
-  · 홍지관 2층 (카페 앞) 1대
-  · 대학본부 1층 (교육행정팀 앞) 1대
-- 온라인: 대학 홈페이지 학생서비스 → 행정서비스 → 증명서발급 메뉴가 있다.
-- 그 밖에: 교무·인사팀에서 따로 발급받거나, 외부 행정기관을 통해 우편·FAX 민원으로 받을 수 있다. 수수료는 총장이 따로 정한다. (학사 규정 제58조)
-- 졸업예정증명서를 받을 수 있는 사람: 입학 당시 수업연한에 따라 졸업학기 등록을 마치고, 지금까지 취득한 학점과 졸업학기 신청학점을 합해 졸업학점 이상이 되는 사람. (제57조)
-- 문의: 교육행정팀 학력·증명발급 031-467-4715 (대학본부 1층).
-
+[Certificate Issuance Guide Card] Certificates of expected graduation, enrollment, transcript, leave of absence (source: unmanned certificate kiosk location notice, Academic Regulations (학사 규정) Articles 57 and 58, university website menu)
+- Where to print: You can print directly at the unmanned certificate kiosks (automatic certificate kiosks) on campus. Certificate of enrollment, transcript, certificate of leave of absence (휴학), certificate of (expected) graduation, and academic record are available.
+  · Hongji Hall (홍지관) 2F (in front of the cafe) 1 unit
+  · Main Administration Building (대학본부) 1F (in front of the Educational Administration Team (교육행정팀)) 1 unit
+- Online: University website, Student Services → Administrative Services → Certificate Issuance menu.
+- Other: You can get them separately from the Academic Affairs Office (교무·인사팀), or by mail or fax civil petition through an external administrative agency. The fee is set separately by the President. (Academic Regulations Article 58)
+- Who can get a certificate of expected graduation: A person who has completed registration for the graduating semester according to the program length at the time of admission, and whose credits earned so far plus the credits applied for in the graduating semester add up to at least the graduation credits. (Article 57)
+- Inquiries: Educational Administration Team academic records and certificate issuance 031-467-4715 (Main Administration Building 1F).

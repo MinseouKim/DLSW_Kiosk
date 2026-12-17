@@ -1,13 +1,12 @@
-# 학생증 분실 재발급 안내 카드: 학생증 잃어버렸을 때 신고와 재교부
+# Lost Student ID Reissue Guide Card: Reporting and Reissue When You Lose Your Student ID
 
 > Unofficial summary collected by a student project. It is not an official Daelim University service. Before anyone applies for anything, confirm with the source link or the responsible office.
 > Source: https://www.daelim.ac.kr/cms/FrCon/index.do?MENU_ID=2840
 > Collected: 2026-12-17
-> The text below is in Korean, as collected.
+> English translation of the Korean source, made by an AI model. The Korean page at the source link is authoritative.
 
-[학생증 안내 카드] 분실·재발급 (원문: 학사 규정 제64조, 제61조)
-- 학생증을 잃어버리면 지체 없이 학생복지팀에 신고하고, 분실사유서를 붙여 재교부 절차를 밟는다. (제64조)
-- 학생증은 항상 가지고 다녀야 한다. 학생증이 없으면 수강과 도서관 출입이 허가되지 않는다. (제61조)
-- 재발급 수수료, 걸리는 날짜, 접수 장소의 세부는 수집한 자료에서 확인하지 못했다. 학생복지팀에 문의한다.
-- 문의: 학생복지팀 031-467-4720 (학생회관 5층).
-
+[Student ID Guide Card] Loss and Reissue (Source: Academic Rules Article 64, Article 61)
+- If you lose your student ID, report it to the Student Welfare Team (학생복지팀) without delay and go through the reissue procedure with a statement of the reason for loss attached. (Article 64)
+- You must carry your student ID at all times. Without a student ID, course attendance and library entry are not permitted. (Article 61)
+- Details such as the reissue fee, processing time, and where to apply could not be confirmed in the collected materials. Ask the Student Welfare Team (학생복지팀).
+- Inquiries: Student Welfare Team (학생복지팀) 031-467-4720 (Student Center 5th floor).
